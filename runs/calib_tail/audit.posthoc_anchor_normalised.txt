@@ -1,0 +1,91 @@
+== 7b
+  baseline rerun byte-identical to: ['h100_7b.math500.byload_16k.baseline.propshare.csv', 'math500.reversal_ci_byload_16k.csv']
+  baseline counts: b=0 J 8/8, b=0 S 8/11, b=1 J 1/1, b=1 S 8/11, b=2 S 8/11, b=4 S 8/11, b=8 S 8/11, b=16 S 8/11, b=32 S 8/11, b=64 S 8/11
+  tailmeasured vs shipped baseline: significance counts changed in 0 (b, unit) cells; frontier picks changed in 6 rows; significance flips on a common row: 0
+    pick b=32 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.129 SIG -> (64,512) +0.203 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.165 SIG -> (64,1024) +0.204 SIG
+    pick b=64 seconds row (1,4096): (16,2048) +0.094 SIG -> (32,2048) +0.126 SIG
+    pick b=64 seconds row (1,8192): (32,2048) +0.032 SIG -> (64,2048) +0.057 SIG
+    pick b=64 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+  tailmeasured vs September tailpatched: significance counts changed in 0 (b, unit) cells; frontier picks changed in 0 rows; significance flips on a common row: 0
+  tailmeasured_decode vs shipped baseline: significance counts changed in 2 (b, unit) cells; frontier picks changed in 16 rows; significance flips on a common row: 1
+    count b=1 joules: 1/1 -> 2/2
+    count b=64 seconds: 8/11 -> 9/11
+    pick b=0 joules row (1,1024): (32,512) +0.129 SIG -> (64,512) +0.203 SIG
+    pick b=0 joules row (1,2048): (32,1024) +0.165 SIG -> (64,1024) +0.204 SIG
+    pick b=0 joules row (1,4096): (16,2048) +0.094 SIG -> (32,2048) +0.126 SIG
+    pick b=0 joules row (1,8192): (8,4096) +0.070 SIG -> (16,4096) +0.092 SIG
+    pick b=0 joules row (1,16384): (4,8192) +0.065 SIG -> (8,8192) +0.088 SIG
+    pick b=0 joules row (2,8192): (8,4096) +0.028 SIG -> (16,4096) +0.049 SIG
+    pick b=0 joules row (2,16384): (4,8192) +0.043 SIG -> (8,8192) +0.067 SIG
+    pick b=0 joules row (4,16384): (8,8192) +0.010 SIG -> (16,8192) +0.020 SIG
+    pick b=1 joules row (4,16384): none -> (8,8192) +0.010 SIG
+    pick b=32 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.129 SIG -> (64,512) +0.203 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.165 SIG -> (64,1024) +0.204 SIG
+    pick b=64 seconds row (1,4096): (16,2048) +0.094 SIG -> (64,2048) +0.151 SIG
+    pick b=64 seconds row (1,8192): (32,2048) +0.032 SIG -> (64,2048) +0.057 SIG
+    pick b=64 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+    pick b=64 seconds row (4,8192): (32,4096) +0.009 ns -> (64,4096) +0.019 SIG
+    flip b=64 seconds row (4,8192): False -> True
+  tailmeasured_decode vs September tailpatched_power: significance counts changed in 1 (b, unit) cells; frontier picks changed in 2 rows; significance flips on a common row: 1
+    count b=64 seconds: 8/11 -> 9/11
+    pick b=64 seconds row (1,4096): (32,2048) +0.126 SIG -> (64,2048) +0.151 SIG
+    pick b=64 seconds row (4,8192): (32,4096) +0.009 ns -> (64,4096) +0.019 SIG
+    flip b=64 seconds row (4,8192): False -> True
+
+== 1p5b
+  baseline rerun byte-identical to: ['h100_1p5b.math500.byload_16k.baseline.propshare.csv', 'math500.reversal_ci_byload_16k.csv']
+  baseline counts: b=0 J 11/11, b=0 S 12/13, b=1 J 7/9, b=1 S 12/13, b=2 J 6/6, b=2 S 12/13, b=4 J 5/5, b=4 S 12/13, b=8 J 1/1, b=8 S 12/13, b=16 S 12/13, b=32 S 12/13, b=64 S 9/10
+  tailmeasured vs shipped baseline: significance counts changed in 1 (b, unit) cells; frontier picks changed in 9 rows; significance flips on a common row: 1
+    count b=64 seconds: 9/10 -> 10/10
+    pick b=16 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.172 SIG -> (64,512) +0.195 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.214 SIG -> (64,1024) +0.239 SIG
+    pick b=64 seconds row (1,16384): (32,4096) +0.187 SIG -> (64,4096) +0.199 SIG
+    pick b=64 seconds row (2,4096): (32,2048) +0.104 SIG -> (64,2048) +0.120 SIG
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (4,4096): (32,2048) +0.013 ns -> (64,2048) +0.029 SIG
+    flip b=64 seconds row (4,4096): False -> True
+  tailmeasured vs September tailpatched: significance counts changed in 0 (b, unit) cells; frontier picks changed in 1 rows; significance flips on a common row: 0
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+  tailmeasured_decode vs shipped baseline: significance counts changed in 5 (b, unit) cells; frontier picks changed in 24 rows; significance flips on a common row: 2
+    count b=0 joules: 11/11 -> 11/12
+    count b=1 joules: 7/9 -> 9/10
+    count b=2 joules: 6/6 -> 5/5
+    count b=4 joules: 5/5 -> 3/3
+    count b=64 seconds: 9/10 -> 10/10
+    pick b=0 joules row (1,8192): (8,4096) +0.173 SIG -> (16,4096) +0.204 SIG
+    pick b=0 joules row (1,16384): (16,4096) +0.168 SIG -> (8,8192) +0.199 SIG
+    pick b=0 joules row (2,4096): (16,2048) +0.075 SIG -> (32,2048) +0.104 SIG
+    pick b=0 joules row (2,8192): (8,4096) +0.064 SIG -> (16,4096) +0.095 SIG
+    pick b=0 joules row (2,16384): (8,8192) +0.105 SIG -> (16,8192) +0.126 SIG
+    pick b=0 joules row (4,4096): none -> (32,2048) +0.013 ns
+    pick b=0 joules row (4,16384): (8,8192) +0.026 SIG -> (16,8192) +0.047 SIG
+    pick b=1 joules row (1,4096): (16,1024) +0.003 ns -> (32,1024) +0.049 SIG
+    pick b=1 joules row (2,8192): (4,4096) +0.012 SIG -> (32,2048) +0.025 SIG
+    pick b=1 joules row (4,8192): none -> (16,4096) +0.013 SIG
+    pick b=2 joules row (1,8192): (2,4096) +0.030 SIG -> none
+    pick b=4 joules row (1,16384): (8,2048) +0.022 SIG -> none
+    pick b=4 joules row (2,8192): (4,4096) +0.012 SIG -> none
+    pick b=16 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.172 SIG -> (64,512) +0.195 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.214 SIG -> (64,1024) +0.239 SIG
+    pick b=64 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=64 seconds row (1,8192): (8,4096) +0.173 SIG -> (16,4096) +0.204 SIG
+    pick b=64 seconds row (1,16384): (32,4096) +0.187 SIG -> (64,4096) +0.199 SIG
+    pick b=64 seconds row (2,4096): (32,2048) +0.104 SIG -> (64,2048) +0.120 SIG
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (4,4096): (32,2048) +0.013 ns -> (64,2048) +0.029 SIG
+    flip b=1 joules row (1,4096): False -> True
+    flip b=64 seconds row (4,4096): False -> True
+  tailmeasured_decode vs September tailpatched_power: significance counts changed in 0 (b, unit) cells; frontier picks changed in 3 rows; significance flips on a common row: 0
+    pick b=64 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=64 seconds row (1,8192): (8,4096) +0.173 SIG -> (16,4096) +0.204 SIG
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+

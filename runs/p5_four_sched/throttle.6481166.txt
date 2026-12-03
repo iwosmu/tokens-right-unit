@@ -1,0 +1,2 @@
+samples=34424
+gpu0: plim_w=[700.0] throttle_hist={1: 434, 0: 26572, 4: 7418} nonbenign={4: 7418}

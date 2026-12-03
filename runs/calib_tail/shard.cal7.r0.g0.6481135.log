@@ -1,0 +1,111 @@
+/home/iwosmu/aaai27/repo/harness/calibrate.py:30: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+idle baseline: {'mean_w': 118.67405666666666, 'joules': 3554.2835681192873, 'n': 600, 'mean_wi': 118.66118666666667}
+{'batch': 16, 'ctx': 512, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.2384, 'decode_s': 2.1578, 'decode_tok_s': 1898.2, 'mean_w': 422.7, 'replay_tok_s': 1839.8, 'replay_w': 391.1, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.818, 'queue_max': 0.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 512, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.2268, 'decode_s': 2.1723, 'decode_tok_s': 1885.6, 'mean_w': 424.7, 'replay_tok_s': 1836.3, 'replay_w': 394.2, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.909, 'queue_max': 0.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 512, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.216, 'decode_s': 2.1836, 'decode_tok_s': 1875.8, 'mean_w': 424.9, 'replay_tok_s': 1839.1, 'replay_w': 393.6, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.833, 'queue_max': 0.0, 'n_poll': 12}
+{'batch': 16, 'ctx': 512, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.2173, 'decode_s': 2.1876, 'decode_tok_s': 1872.4, 'mean_w': 427.3, 'replay_tok_s': 1844.5, 'replay_w': 394.2, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.833, 'queue_max': 0.0, 'n_poll': 12}
+{'batch': 16, 'ctx': 512, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.2212, 'decode_s': 2.1778, 'decode_tok_s': 1880.8, 'mean_w': 429.4, 'replay_tok_s': 1838.9, 'replay_w': 395.6, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.75, 'queue_max': 0.0, 'n_poll': 12}
+{'batch': 64, 'ctx': 512, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.8361, 'decode_s': 2.6456, 'decode_tok_s': 6193.0, 'mean_w': 566.2, 'replay_tok_s': 5693.1, 'replay_w': 472.8, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.647, 'queue_max': 19.0, 'n_poll': 17}
+{'batch': 64, 'ctx': 512, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.88, 'decode_s': 2.5978, 'decode_tok_s': 6306.9, 'mean_w': 565.5, 'replay_tok_s': 5680.8, 'replay_w': 472.3, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.647, 'queue_max': 24.0, 'n_poll': 17}
+{'batch': 64, 'ctx': 512, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.8718, 'decode_s': 2.6137, 'decode_tok_s': 6268.4, 'mean_w': 563.7, 'replay_tok_s': 5613.2, 'replay_w': 470.1, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.688, 'queue_max': 20.0, 'n_poll': 16}
+{'batch': 64, 'ctx': 512, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.8818, 'decode_s': 2.584, 'decode_tok_s': 6340.6, 'mean_w': 568.4, 'replay_tok_s': 5688.0, 'replay_w': 473.9, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.706, 'queue_max': 13.0, 'n_poll': 17}
+{'batch': 64, 'ctx': 512, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.8619, 'decode_s': 2.6214, 'decode_tok_s': 6250.2, 'mean_w': 562.8, 'replay_tok_s': 5698.0, 'replay_w': 474.8, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.706, 'queue_max': 19.0, 'n_poll': 17}
+{'batch': 128, 'ctx': 512, 'rep': 1, 'role': 'tail', 'prefill_s': 1.7616, 'decode_s': 3.4329, 'decode_tok_s': 9545.4, 'mean_w': 606.5, 'replay_tok_s': 7519.9, 'replay_w': 518.4, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.609, 'queue_max': 42.0, 'n_poll': 23}
+{'batch': 128, 'ctx': 512, 'rep': 2, 'role': 'tail', 'prefill_s': 1.8629, 'decode_s': 3.2485, 'decode_tok_s': 10087.2, 'mean_w': 608.8, 'replay_tok_s': 7634.9, 'replay_w': 519.0, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.652, 'queue_max': 12.0, 'n_poll': 23}
+{'batch': 128, 'ctx': 512, 'rep': 3, 'role': 'tail', 'prefill_s': 1.8859, 'decode_s': 3.187, 'decode_tok_s': 10281.7, 'mean_w': 607.3, 'replay_tok_s': 7707.2, 'replay_w': 522.7, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.565, 'queue_max': 42.0, 'n_poll': 23}
+{'batch': 128, 'ctx': 512, 'rep': 4, 'role': 'tail', 'prefill_s': 1.8652, 'decode_s': 3.2121, 'decode_tok_s': 10201.4, 'mean_w': 612.4, 'replay_tok_s': 7715.9, 'replay_w': 522.9, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.609, 'queue_max': 30.0, 'n_poll': 23}
+{'batch': 128, 'ctx': 512, 'rep': 5, 'role': 'tail', 'prefill_s': 1.8554, 'decode_s': 3.2423, 'decode_tok_s': 10106.4, 'mean_w': 603.7, 'replay_tok_s': 7713.1, 'replay_w': 525.0, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.652, 'queue_max': 38.0, 'n_poll': 23}
+{'batch': 256, 'ctx': 512, 'rep': 1, 'role': 'tail', 'prefill_s': 3.7527, 'decode_s': 4.4155, 'decode_tok_s': 14842.3, 'mean_w': 662.3, 'replay_tok_s': 11094.0, 'replay_w': 611.6, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.528, 'queue_max': 165.0, 'n_poll': 36}
+Traceback (most recent call last):
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 136, in handle_async_request
+    raise exc
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_backends/anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/iwosmu/aaai27/repo/harness/calibrate_tail.py", line 224, in <module>
+    main()
+  File "/home/iwosmu/aaai27/repo/harness/calibrate_tail.py", line 220, in main
+    asyncio.run(amain(ap.parse_args()))
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/repo/harness/calibrate_tail.py", line 194, in amain
+    rows = await measure_cell(client, mclient, base, rng, power, batch, ctx,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/repo/harness/calibrate_tail.py", line 96, in measure_cell
+    t_all, outs = await run_batch(client, base, prompts, gen)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/repo/harness/calibrate.py", line 81, in run_batch
+    outs = await asyncio.gather(*[one(p) for p in prompts])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/repo/harness/calibrate.py", line 73, in one
+    r = await client.post(f"{base}/generate", json={
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1859, in post
+    return await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/iwosmu/aaai27/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadError
+sys:1: RuntimeWarning: coroutine 'connect_tcp.<locals>.try_connect' was never awaited
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback

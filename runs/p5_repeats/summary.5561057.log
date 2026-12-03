@@ -1,0 +1,18 @@
+Three-arm serving replicates (job 5561057), Latin-square arm order.
+Energy attributed per replicate by its own GPU UUID.
+
+rep                              order         arm    n     acc     SLO  medlat_s      MJ
+  0          controller,static8,static      static  120  96.7%  46.7%     104.7   0.450
+  0          controller,static8,static     static8  120  97.5%  82.5%      45.2   0.354
+  0          controller,static8,static  controller  120  94.2%  80.8%      57.5   0.408
+  1          static8,static,controller      static  120  95.0%  53.3%      85.8   0.455
+  1          static8,static,controller     static8  120  95.0%  81.7%      48.5   0.359
+  1          static8,static,controller  controller  120  97.5%  67.5%      61.3   0.414
+  2          static,controller,static8      static  120  95.0%  53.3%      84.4   0.461
+  2          static,controller,static8     static8  120  92.5%  79.2%      44.3   0.361
+  2          static,controller,static8  controller  120  95.0%  80.8%      50.2   0.408
+
+Pre-registered acceptance: E(static8) < E(controller) < E(static16) per replicate
+  rep0: 0.354 < 0.408 < 0.450  PASS   E8/E16=0.786  Ectrl/E8=1.152
+  rep1: 0.359 < 0.414 < 0.455  PASS   E8/E16=0.787  Ectrl/E8=1.156
+  rep2: 0.361 < 0.408 < 0.461  PASS   E8/E16=0.783  Ectrl/E8=1.130

@@ -1,0 +1,12 @@
+field insitu/calib_only; 8 length-resample reps per (seed, arm); SLO 90 s; rate 0.15; 120 queries
+seed  realized_rate  distinct_problems | SLO% static/static8/static32/ctrl | med latency s | A_slo  A_lat_s  A_E%  | B_slo  B_E%
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+   7  0.164/s       104              |  47.5  72.9   nan  67.9 |  98.3  46.6   nan  62.3 |  +26.3   -52.8  -21.1 |   -6.2  +15.9
+   8  0.149/s       107              |  45.4  74.2   nan  66.2 | 108.5  42.0   nan  58.0 |  +27.5   -62.0  -20.4 |   -7.5  +11.5
+   9  0.161/s       108              |  46.7  68.3   nan  65.8 | 118.1  45.3   nan  55.9 |  +22.9   -73.5  -22.9 |   -2.5  +10.8
+  10  0.161/s       105              |  37.1  65.4   nan  64.2 | 141.2  50.0   nan  62.5 |  +29.2   -93.4  -22.9 |   -1.2  +13.2
+  11  0.143/s       109              |  47.1  74.2   nan  70.0 |  95.6  44.8   nan  59.2 |  +25.8   -50.6  -21.8 |   -4.2  +13.6
+  12  0.155/s       107              |  45.0  75.8   nan  67.9 | 116.5  43.0   nan  62.7 |  +30.0   -75.7  -21.1 |   -6.7  +16.4
+  13  0.163/s       102              |  38.8  66.7   nan  61.2 | 136.2  50.4   nan  64.4 |  +27.5   -84.2  -22.9 |   -4.2  +12.8
+  14  0.161/s       105              |  37.9  61.7   nan  60.4 | 145.5  58.7   nan  64.3 |  +22.5   -87.1  -22.0 |   -1.7  +10.3
+  15  0.135/s       111              |  50.0  76.2   nan  73.8 |  90.6  40.0   nan  57.1 |  +28.3   -50.9  -19.9 |   -2.1  +13.3

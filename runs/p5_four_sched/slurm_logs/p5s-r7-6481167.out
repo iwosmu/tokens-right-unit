@@ -1,0 +1,28 @@
+CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0 node=r14-6
+Cuda compilation tools, release 12.8, V12.8.61
+Build cuda_12.8.r12.8/compiler.35404655_0
+sglang 0.5.9 httpx 0.28.1
+preflight ok: CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0
+split layout: replicate 7 (square 1, position 3)
+WARN: cannot lock clocks (no root) — recording actual clocks instead; report in paper
+pre-analysis sha256 verified: a217af9f3f6bdc4298ad9a16ddc89f7d801a7c9ea4cb90eba346af7138df022b
+square 1: launched server gpu=0 uuid=GPU-b9265590-f643-8ef0-7604-434a5f52577b port=25318 pid=2268423
+square 1: server gpu=0 healthy on :25318
+square 1: launched replicate 7 seed=15 order=static8,static32,controller,static on gpu=0 port=25318
+square 1 done rc=0
+samples=41029
+gpu0: plim_w=[700.0] throttle_hist={1: 436, 0: 36787, 4: 3806} nonbenign={4: 3806}
+=== replicate 7 ===
+  n=120  accuracy=95.0%  SLO=49.2%  median_latency=92.2 s
+  realized_rate=0.135/s  b_seen median/max=98.5/181
+  actions: 120×(16,8192)
+  board_energy=0.538 MJ
+
+Pairwise deltas:
+static32 - static8: accuracy -1.7 pp; SLO +12.5 pp; median latency +14.7 s (+28.4%); rate -0.000/s; energy +0.153 MJ (+35.9%)
+controller - static8: accuracy -1.7 pp; SLO -5.8 pp; median latency +3.1 s (+6.0%); rate -0.000/s; energy +0.058 MJ (+13.7%)
+static - static8: accuracy +1.7 pp; SLO -31.7 pp; median latency +40.6 s (+78.8%); rate -0.000/s; energy +0.111 MJ (+26.1%)
+controller - static32: accuracy +0.0 pp; SLO -18.3 pp; median latency -11.6 s (-17.5%); rate -0.000/s; energy -0.095 MJ (-16.3%)
+static - static32: accuracy +3.3 pp; SLO -44.2 pp; median latency +26.0 s (+39.2%); rate -0.000/s; energy -0.042 MJ (-7.2%)
+static - controller: accuracy +3.3 pp; SLO -25.8 pp; median latency +37.6 s (+68.7%); rate +0.000/s; energy +0.053 MJ (+10.9%)
+DONE p5_four_sched rc=0

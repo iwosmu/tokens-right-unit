@@ -1,0 +1,126 @@
+== 7b grid a_shipped (runs/calib_h100_7b/calib.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/h100_7b/math500.reversal_ci_byload_16k.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:4/6 b=1:6/8 b=2:7/8 b=4:8/9 b=8:8/9 b=16:8/10 b=32:8/11 b=64:8/11
+  whole-instance energy, largest significant gain (points): b=0:+16.4 b=1:+16.4 b=2:+16.4 b=4:+20.3 b=8:+20.3 b=16:+20.3 b=32:+20.4 b=64:+16.4
+    range over b: +16.4 to +20.4; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:8/11 b=1:8/11 b=2:8/11 b=4:8/11 b=8:8/11 b=16:8/11 b=32:8/11 b=64:8/11
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:8/8 b=1:1/1 b=2:0/0 b=4:0/0 b=8:0/0 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:15.0 (42) b=1:14.2 (42) b=2:13.6 (42) b=4:12.4 (42) b=8:10.6 (42) b=16:8.2 (42) b=32:5.2 (40) b=64:3.7 (40)
+  energy pick != latency pick, rows/rows with a reversal: b=0:10/11 b=1:10/11 b=2:10/11 b=4:7/11 b=8:6/11 b=16:3/11 b=32:1/11 b=64:0/11
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 2048), (32, 1024), (64, 1024)), ((1, 4096), (16, 2048), (32, 2048)), ((4, 8192), (4, 8192), (32, 4096))]
+    b=32 differing rows (token row, energy pick, latency pick): [((1, 4096), (16, 2048), (32, 2048))]
+    CHECK b=0 rows equal math500.reversal_ci_shelltotal_16k.csv: computed True, printed True -> reproduces
+    CHECK seconds rows equal the shipped by-load CSV: computed True, printed True -> reproduces
+    CHECK largest gain equals figures.meter_series: computed True, printed True -> reproduces
+    CHECK l.588-590 range 7B: computed ('+16.4', '+20.4'), printed ('+16.4', '+20.4') -> reproduces
+    CHECK l.592-593 CoV 7B b=0, b=64: computed ('15.0', '3.7'), printed ('15.0', '3.7') -> reproduces
+    CHECK l.594-598 picks differ 7B b=0, 8, 64: computed ((10, 11), (6, 11), (0, 11)), printed ((10, 11), (6, 11), (0, 11)) -> reproduces
+    CHECK Table 1 whole-instance b=0, 7B: computed (4, 6), printed (4, 6) -> reproduces
+    CHECK submitted latency counts 7B, every b: computed {(8, 11)}, printed {(8, 11)} -> reproduces
+
+== 7b grid b_m1 (runs/calib_tail/calib_h100_7b.tailmeasured.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/calib_tail/audit/h100_7b.byload_16k.tailmeasured.propshare.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:4/6 b=1:6/8 b=2:7/8 b=4:8/9 b=8:8/9 b=16:8/10 b=32:8/11 b=64:8/11
+  whole-instance energy, largest significant gain (points): b=0:+16.4 b=1:+16.4 b=2:+20.3 b=4:+20.3 b=8:+20.3 b=16:+20.4 b=32:+20.4 b=64:+20.4
+    range over b: +16.4 to +20.4; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:8/11 b=1:8/11 b=2:8/11 b=4:8/11 b=8:8/11 b=16:8/11 b=32:8/11 b=64:9/11
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:8/8 b=1:1/1 b=2:0/0 b=4:0/0 b=8:0/0 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:15.0 (42) b=1:14.2 (42) b=2:13.6 (42) b=4:12.5 (42) b=8:10.8 (42) b=16:8.5 (42) b=32:5.7 (40) b=64:3.1 (40)
+  energy pick != latency pick, rows/rows with a reversal: b=0:10/11 b=1:10/11 b=2:9/11 b=4:7/11 b=8:6/11 b=16:2/11 b=32:2/11 b=64:2/11
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 4096), (16, 2048), (32, 2048)), ((4, 8192), (4, 8192), (32, 4096))]
+    b=32 differing rows (token row, energy pick, latency pick): [((1, 4096), (16, 2048), (32, 2048)), ((2, 16384), (32, 4096), (64, 4096))]
+    b=64 differing rows (token row, energy pick, latency pick): [((1, 4096), (32, 2048), (64, 2048)), ((4, 8192), (32, 4096), (64, 4096))]
+
+== 7b grid c_m1_anchornorm (runs/calib_tail/posthoc_anchor_normalised/calib_h100_7b.tailmeasured.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/calib_tail/posthoc_anchor_normalised/audit/h100_7b.byload_16k.tailmeasured.propshare.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:4/6 b=1:6/8 b=2:7/8 b=4:8/9 b=8:8/9 b=16:8/10 b=32:8/11 b=64:8/11
+  whole-instance energy, largest significant gain (points): b=0:+16.4 b=1:+16.4 b=2:+20.3 b=4:+20.3 b=8:+20.3 b=16:+20.4 b=32:+20.4 b=64:+20.4
+    range over b: +16.4 to +20.4; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:8/11 b=1:8/11 b=2:8/11 b=4:8/11 b=8:8/11 b=16:8/11 b=32:8/11 b=64:8/11
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:8/8 b=1:1/1 b=2:0/0 b=4:0/0 b=8:0/0 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:15.0 (42) b=1:14.2 (42) b=2:13.6 (42) b=4:12.5 (42) b=8:10.8 (42) b=16:8.5 (42) b=32:5.7 (40) b=64:3.1 (40)
+  energy pick != latency pick, rows/rows with a reversal: b=0:10/11 b=1:10/11 b=2:9/11 b=4:7/11 b=8:6/11 b=16:2/11 b=32:2/11 b=64:0/11
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 4096), (16, 2048), (32, 2048)), ((4, 8192), (4, 8192), (32, 4096))]
+    b=32 differing rows (token row, energy pick, latency pick): [((1, 4096), (16, 2048), (32, 2048)), ((2, 16384), (32, 4096), (64, 4096))]
+
+== 1p5b grid a_shipped (runs/calib_h100_1p5b/calib.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/h100_1p5b/math500.reversal_ci_byload_16k.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:11/13 b=1:11/13 b=2:11/13 b=4:11/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:10/10
+  whole-instance energy, largest significant gain (points): b=0:+17.2 b=1:+17.2 b=2:+21.4 b=4:+21.4 b=8:+21.4 b=16:+22.1 b=32:+23.9 b=64:+22.1
+    range over b: +17.2 to +23.9; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:12/13 b=1:12/13 b=2:12/13 b=4:12/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:9/10
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:11/11 b=1:7/9 b=2:6/6 b=4:5/5 b=8:1/1 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:24.0 (42) b=1:22.8 (42) b=2:22.1 (42) b=4:21.0 (42) b=8:18.9 (42) b=16:16.3 (42) b=32:14.0 (42) b=64:11.6 (37)
+  energy pick != latency pick, rows/rows with a reversal: b=0:12/13 b=1:11/13 b=2:11/13 b=4:10/13 b=8:9/13 b=16:3/13 b=32:0/13 b=64:4/10
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 2048), (32, 1024), (64, 1024)), ((2, 4096), (32, 2048), (64, 2048)), ((1, 16384), (32, 4096), (64, 4096))]
+    b=64 differing rows (token row, energy pick, latency pick): [((1, 8192), (16, 4096), (8, 4096)), ((2, 4096), (64, 2048), (32, 2048)), ((1, 16384), (64, 4096), (32, 4096)), ((4, 4096), (64, 2048), (32, 2048))]
+    CHECK b=0 rows equal math500.reversal_ci_shelltotal_16k.csv: computed True, printed True -> reproduces
+    CHECK seconds rows equal the shipped by-load CSV: computed True, printed True -> reproduces
+    CHECK largest gain equals figures.meter_series: computed True, printed True -> reproduces
+    CHECK l.588-590 range 1.5B: computed ('+17.2', '+23.9'), printed ('+17.2', '+23.9') -> reproduces
+    CHECK l.594-598 picks differ 1.5B b=0, 64: computed ((12, 13), (4, 10)), printed ((12, 13), (4, 10)) -> reproduces
+    CHECK Table 1 whole-instance b=0, 1.5B: computed (11, 13), printed (11, 13) -> reproduces
+    CHECK submitted latency counts 1.5B, b<=32 and b=64: computed ({(12, 13)}, (9, 10)), printed ({(12, 13)}, (9, 10)) -> reproduces
+
+== 1p5b grid b_m1 (runs/calib_tail/calib_h100_1p5b.tailmeasured.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/calib_tail/audit/h100_1p5b.byload_16k.tailmeasured.propshare.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:11/13 b=1:11/13 b=2:11/13 b=4:11/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:10/10
+  whole-instance energy, largest significant gain (points): b=0:+17.2 b=1:+17.2 b=2:+21.4 b=4:+21.4 b=8:+21.4 b=16:+23.9 b=32:+23.9 b=64:+23.9
+    range over b: +17.2 to +23.9; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:12/13 b=1:12/13 b=2:12/13 b=4:12/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:10/10
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:11/11 b=1:7/9 b=2:6/6 b=4:5/5 b=8:1/1 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:24.0 (42) b=1:22.8 (42) b=2:22.1 (42) b=4:21.0 (42) b=8:19.0 (42) b=16:16.3 (42) b=32:14.1 (42) b=64:11.6 (37)
+  energy pick != latency pick, rows/rows with a reversal: b=0:12/13 b=1:11/13 b=2:11/13 b=4:10/13 b=8:9/13 b=16:1/13 b=32:2/13 b=64:0/10
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 4096), (32, 2048), (64, 2048))]
+    b=32 differing rows (token row, energy pick, latency pick): [((1, 4096), (32, 2048), (64, 2048)), ((2, 8192), (32, 4096), (64, 4096))]
+
+== 1p5b grid c_m1_anchornorm (runs/calib_tail/posthoc_anchor_normalised/calib_h100_1p5b.tailmeasured.jsonl)
+  seconds rows equal the by-load CSV of this grid (runs/calib_tail/posthoc_anchor_normalised/audit/h100_1p5b.byload_16k.tailmeasured.propshare.csv): True
+  largest significant gain equals figures.meter_series: True
+  whole-instance energy, significant/candidate rows: b=0:11/13 b=1:11/13 b=2:11/13 b=4:11/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:10/10
+  whole-instance energy, largest significant gain (points): b=0:+17.2 b=1:+17.2 b=2:+21.4 b=4:+21.4 b=8:+21.4 b=16:+23.9 b=32:+23.9 b=64:+23.9
+    range over b: +17.2 to +23.9; significant reversal at every b: True
+  latency, significant/candidate rows: b=0:12/13 b=1:12/13 b=2:12/13 b=4:12/13 b=8:12/13 b=16:12/13 b=32:12/13 b=64:10/10
+  slot-share energy (by-load CSV), significant/candidate rows: b=0:11/11 b=1:7/9 b=2:6/6 b=4:5/5 b=8:1/1 b=16:0/0 b=32:0/0 b=64:0/0
+  CoV of implied average power, % (n configs): b=0:24.0 (42) b=1:22.8 (42) b=2:22.1 (42) b=4:21.0 (42) b=8:19.0 (42) b=16:16.3 (42) b=32:14.1 (42) b=64:11.5 (37)
+  energy pick != latency pick, rows/rows with a reversal: b=0:12/13 b=1:11/13 b=2:11/13 b=4:10/13 b=8:9/13 b=16:2/13 b=32:2/13 b=64:2/10
+    b=16 differing rows (token row, energy pick, latency pick): [((1, 4096), (32, 2048), (64, 2048)), ((1, 16384), (32, 4096), (64, 4096))]
+    b=32 differing rows (token row, energy pick, latency pick): [((1, 4096), (32, 2048), (64, 2048)), ((2, 8192), (32, 4096), (64, 4096))]
+    b=64 differing rows (token row, energy pick, latency pick): [((1, 4096), (64, 2048), (32, 2048)), ((1, 8192), (16, 4096), (8, 4096))]
+
+== serving section, 7B: table rule of harness/controller.py:build_policy(acc >= 0.92, SLO 90 s)
+  grid a_shipped
+    final surface (accmatrix_16k): table b=0:(32, 4096) b=1:(32, 4096) b=2:(32, 4096) b=4:(32, 4096) b=8:(32, 4096) b=16:(32, 4096) b=32:(32, 4096) b=64:(32, 4096)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.8 b=2:-8.3 b=4:-10.7 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-20.6  -> range -4.4 to -20.6
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9201
+    CHECK l.651 (32,4k) at every bucket: computed {(32, 4096)}, printed {(32, 4096)} -> reproduces
+    CHECK l.679 predicted 4.4-20.6% below: computed ('4.4', '20.6'), printed ('4.4', '20.6') -> reproduces
+    CHECK l.691-693 ceilings 122 and 106: computed (122, 106), printed (122, 106) -> reproduces
+    earlier surface (accmatrix, L<=8k): table b=0:(8, 8192) b=1:(8, 8192) b=2:(8, 8192) b=4:(8, 8192) b=8:(8, 8192) b=16:(8, 8192) b=32:(64, 4096) b=64:(8, 8192)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.7 b=2:-8.3 b=4:-10.6 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-20.6  -> range -4.4 to -20.6
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9188
+    CHECK l.649 (8,8k) at every bucket but b=32, there (64,4k): computed {32: (64, 4096)}, printed {32: (64, 4096)} -> reproduces
+    largest calibrated batch per context after the KV filter: {512: 512, 2048: 512, 8192: 128, 32768: 32}
+  grid b_m1
+    final surface (accmatrix_16k): table b=0:(32, 4096) b=1:(32, 4096) b=2:(32, 4096) b=4:(32, 4096) b=8:(32, 4096) b=16:(32, 4096) b=32:(32, 4096) b=64:(32, 4096)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.8 b=2:-8.3 b=4:-10.7 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-26.0  -> range -4.4 to -26.0
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9201
+    earlier surface (accmatrix, L<=8k): table b=0:(8, 8192) b=1:(8, 8192) b=2:(8, 8192) b=4:(8, 8192) b=8:(8, 8192) b=16:(64, 4096) b=32:(64, 4096) b=64:(64, 4096)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.7 b=2:-8.3 b=4:-10.6 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-25.9  -> range -4.4 to -25.9
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9188
+    largest calibrated batch per context after the KV filter: {512: 512, 2048: 512, 8192: 128, 32768: 32}
+  grid c_m1_anchornorm
+    final surface (accmatrix_16k): table b=0:(32, 4096) b=1:(32, 4096) b=2:(32, 4096) b=4:(32, 4096) b=8:(32, 4096) b=16:(32, 4096) b=32:(32, 4096) b=64:(32, 4096)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.8 b=2:-8.3 b=4:-10.7 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-25.3  -> range -4.4 to -25.3
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9201
+    earlier surface (accmatrix, L<=8k): table b=0:(8, 8192) b=1:(8, 8192) b=2:(8, 8192) b=4:(8, 8192) b=8:(8, 8192) b=16:(64, 4096) b=32:(64, 4096) b=64:(64, 4096)
+      predicted E(32,4096) against E(8,8192), %: b=0:-4.4 b=1:-6.7 b=2:-8.3 b=4:-10.6 b=8:-13.9 b=16:-17.2 b=32:-20.5 b=64:-25.3  -> range -4.4 to -25.3
+      largest b the KV filter still prices: {'(8, 8192)': 122, '(32, 4096)': 106}; acc(32,4096) = 0.9188
+    largest calibrated batch per context after the KV filter: {512: 512, 2048: 512, 8192: 128, 32768: 32}
+
+ALL SHIPPED BASELINE VALUES REPRODUCE

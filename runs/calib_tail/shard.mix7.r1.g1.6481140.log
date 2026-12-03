@@ -1,0 +1,21 @@
+/home/iwosmu/aaai27/repo/harness/calibrate.py:30: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+B=8 rep=0      matched step=10.295 ms P=401.8 W cached=0.9999 run_max=8.0
+Token indices sequence length is longer than the specified maximum sequence length for this model (18067 > 16384). Running this sequence through the model will result in indexing errors
+B=8 rep=0   1024:15360 step=10.321 ms P=403.3 W cached=0.9999 run_max=8.0
+B=8 rep=0   4096:12288 step=10.341 ms P=402.7 W cached=0.9999 run_max=8.0
+B=8 rep=1      matched step=10.296 ms P=404.3 W cached=0.9999 run_max=8.0
+B=8 rep=1   4096:12288 step=10.350 ms P=401.3 W cached=0.9999 run_max=8.0
+B=8 rep=1   1024:15360 step=10.305 ms P=404.1 W cached=0.9999 run_max=8.0
+B=8 rep=2   1024:15360 step=10.304 ms P=404.1 W cached=0.9999 run_max=8.0
+B=8 rep=2   4096:12288 step=10.350 ms P=403.2 W cached=0.9999 run_max=8.0
+B=8 rep=2      matched step=10.294 ms P=401.5 W cached=0.9999 run_max=8.0
+B=8 rep=3   1024:15360 step=10.312 ms P=403.8 W cached=0.9999 run_max=8.0
+B=8 rep=3   4096:12288 step=10.350 ms P=403.3 W cached=0.9999 run_max=8.0
+B=8 rep=3      matched step=10.297 ms P=404.8 W cached=0.9999 run_max=8.0
+B=8 rep=4      matched step=10.294 ms P=404.4 W cached=0.9999 run_max=8.0
+B=8 rep=4   1024:15360 step=10.319 ms P=400.4 W cached=0.9999 run_max=8.0
+B=8 rep=4   4096:12288 step=10.345 ms P=403.5 W cached=0.9999 run_max=8.0
+B=8 rep=5      matched step=10.285 ms P=402.6 W cached=0.9999 run_max=8.0
+B=8 rep=5   4096:12288 step=10.348 ms P=403.5 W cached=0.9999 run_max=8.0
+B=8 rep=5   1024:15360 step=10.318 ms P=402.9 W cached=0.9999 run_max=8.0

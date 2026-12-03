@@ -1,0 +1,17 @@
+CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0 node=r18-3
+vllm 0.31.0
+preflight ok
+WARN: cannot lock clocks (no root) — recording actual clocks instead; report in paper
+launched server gpu=0 uuid=GPU-2f4faa2e-8830-6612-66c2-3c7094a85b58 port=21739 pid=610155
+launched server gpu=1 uuid=GPU-4e2618b1-7fcb-8058-0158-709ebd90ce4d port=21776 pid=610156
+launched server gpu=2 uuid=GPU-c4d839df-dac1-8b61-e477-4767e909d4cc port=21813 pid=610157
+launched server gpu=3 uuid=GPU-2a7b67dc-cfb5-5984-7b7b-696b95c09b53 port=21850 pid=610158
+server gpu=0 healthy on :21739
+server gpu=1 healthy on :21776
+server gpu=2 healthy on :21813
+server gpu=3 healthy on :21850
+round 0: shard block=0 on gpu=0 port=21739 pid=613736
+round 0: shard block=1 on gpu=1 port=21776 pid=613737
+round 0: shard block=2 on gpu=2 port=21813 pid=613738
+round 0: shard block=3 on gpu=3 port=21850 pid=613739
+DONE vllm_pair rc=0

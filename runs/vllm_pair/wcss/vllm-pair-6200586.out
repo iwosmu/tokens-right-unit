@@ -1,0 +1,49 @@
+CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0 node=r18-3
+vllm 0.31.0
+preflight ok
+WARN: cannot lock clocks (no root) — recording actual clocks instead; report in paper
+launched server gpu=0 uuid=GPU-2f4faa2e-8830-6612-66c2-3c7094a85b58 port=21586 pid=606257
+launched server gpu=1 uuid=GPU-4e2618b1-7fcb-8058-0158-709ebd90ce4d port=21623 pid=606258
+launched server gpu=2 uuid=GPU-c4d839df-dac1-8b61-e477-4767e909d4cc port=21660 pid=606259
+launched server gpu=3 uuid=GPU-2a7b67dc-cfb5-5984-7b7b-696b95c09b53 port=21697 pid=606260
+FATAL: server gpu=0 died
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 58, in build_async_engine_client
+    async with build_async_engine_client_from_engine_args(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 92, in build_async_engine_client_from_engine_args
+    async_llm = AsyncLLM.from_vllm_config(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 248, in from_vllm_config
+    return cls(
+           ^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 180, in __init__
+    self.engine_core = EngineCoreClient.make_async_mp_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 167, in make_async_mp_client
+    return AsyncMPClient(
+           ^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1100, in __init__
+    super().__init__(
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 674, in __init__
+    with launch_core_engines(
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/home/iwosmu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1268, in launch_core_engines
+    wait_for_engine_startup(
+  File "/home/iwosmu/aaai27/.venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1348, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

@@ -1,0 +1,3 @@
+index, uuid, pci.bus_id, name, power.limit [W], driver_version
+0, GPU-2fb5fced-7127-34c3-4143-bac6da359cc7, 00000000:DC:00.0, NVIDIA H100, 700.00 W, 595.112.07
+job=6481197 node=r14-9

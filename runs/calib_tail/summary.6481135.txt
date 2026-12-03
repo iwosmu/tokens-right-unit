@@ -1,0 +1,17 @@
+== 7b  job 6481135
+   shard r0 (job 6481135) gpu GPU-058539ab-b5fd-8b3a-6f49-1e7f2f11fabf model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B kv_budget 1201907 idle 118.7 W complete=False
+   B  ctx role     n | engine batch max old/replay (holds) | tok/s: shipped  in-situ  R_eng  R_old [min,max] (per GPU)  R_dec | R_eng/insitu  R_old/shipped | W: shipped  in-situ  P_old  P_dec [min,max] (s/rep)  P_dec-insitu  P_replay(first def.) | cache | T2
+   16   512 anchor    5 |   16/  16 (yes) |    1771    1842    1876    1881 [1872,1898] (1881)    1839 |  1.018  1.062 |  447.9  405.3  424.9  393.2 [393,396] (3.7)  -12.1  394.2 | 0.998 | pass
+   64   512 anchor    5 |   64/  64 (yes) |    6032    6433    6396    6268 [6193,6341] (6268)    5688 |  0.994  1.039 |  579.3  497.9  565.5  476.7 [476,479] (4.3)  -21.2  472.8 | 0.998 | FAIL
+  128   512 tail      5 |  128/ 128 (yes) |    5830    9749   10497   10106 [9545,10282] (10106)    7707 |  1.077  1.734 |  545.4  589.0  607.3  563.5 [560,567] (5.5)  -25.4  522.7 | 0.998 | FAIL
+  T1 (wave defect): tail cells that hold their batch, R_old measured/shipped (confirmed if min over reps > shipped median)
+    (128, 512): 1.73  confirmed
+  T2 (in-situ tail, rate within 5% and decode power within 20 W): 0/1 pass; fail [(128, 512)]; not judged [] -> outcome B
+  anchors: R_old measured/shipped median 1.051 (range 1.039-1.062) -> level moved by more than 5%
+  tail ratios divided by the anchor ratio of the same ctx: (128, 512): 1.65
+  anchors, decode-only minus old-window power (W): (16, 512): -32, (64, 512): -89
+
+  grid tailmeasured: runs/calib_tail/calib_h100_7b.tailmeasured.jsonl  measured cells [(128, 512)]; in-situ model rows (batch not held) []; shipped rows kept (KV-filtered anyway) [(128, 2048), (128, 8192), (128, 32768), (256, 512), (256, 2048), (256, 8192), (256, 32768), (512, 512), (512, 2048), (512, 8192), (512, 32768)]
+  grid tailmeasured_decode: base /home/iwosmu/aaai27/repo/../next/runs/insitu/calib_h100_7b_tailpatched_power.jsonl missing, skipped
+
+== 1p5b: no result files

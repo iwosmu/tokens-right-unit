@@ -1,0 +1,168 @@
+/home/iwosmu/aaai27/repo/harness/calibrate.py:30: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+idle baseline: {'mean_w': 118.33133500000001, 'joules': 3544.020524913788, 'n': 600, 'mean_wi': 118.30129166666666}
+{'batch': 16, 'ctx': 512, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.1008, 'decode_s': 0.8048, 'decode_tok_s': 5089.4, 'mean_w': 248.3, 'replay_tok_s': 4687.8, 'replay_w': None, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.75, 'queue_max': 0.0, 'n_poll': 4}
+{'batch': 16, 'ctx': 512, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.0925, 'decode_s': 0.8091, 'decode_tok_s': 5062.1, 'mean_w': 283.4, 'replay_tok_s': 4715.8, 'replay_w': None, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 1.0, 'queue_max': 0.0, 'n_poll': 4}
+{'batch': 16, 'ctx': 512, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.0852, 'decode_s': 0.8158, 'decode_tok_s': 5021.0, 'mean_w': 287.1, 'replay_tok_s': 4720.2, 'replay_w': None, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 1.0, 'queue_max': 0.0, 'n_poll': 4}
+{'batch': 16, 'ctx': 512, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.0754, 'decode_s': 1.0707, 'decode_tok_s': 3825.6, 'mean_w': 285.2, 'replay_tok_s': 4714.8, 'replay_w': None, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.4, 'queue_max': 0.0, 'n_poll': 5}
+{'batch': 16, 'ctx': 512, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.0733, 'decode_s': 0.8216, 'decode_tok_s': 4985.5, 'mean_w': 290.9, 'replay_tok_s': 4710.2, 'replay_w': None, 'replay_cached_frac': 0.9984} {'run_max': 16.0, 'run_at_nominal': 0.75, 'queue_max': 0.0, 'n_poll': 4}
+{'batch': 64, 'ctx': 512, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.2359, 'decode_s': 1.1255, 'decode_tok_s': 14557.6, 'mean_w': 419.8, 'replay_tok_s': 12433.6, 'replay_w': 371.8, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.714, 'queue_max': 0.0, 'n_poll': 7}
+{'batch': 64, 'ctx': 512, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.3548, 'decode_s': 1.0115, 'decode_tok_s': 16198.2, 'mean_w': 423.4, 'replay_tok_s': 12445.0, 'replay_w': 373.0, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.833, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 64, 'ctx': 512, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.3643, 'decode_s': 1.0002, 'decode_tok_s': 16380.8, 'mean_w': 423.8, 'replay_tok_s': 12434.2, 'replay_w': 371.7, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.667, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 64, 'ctx': 512, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.3999, 'decode_s': 1.1887, 'decode_tok_s': 13783.2, 'mean_w': 406.2, 'replay_tok_s': 12447.2, 'replay_w': 368.4, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.571, 'queue_max': 0.0, 'n_poll': 7}
+{'batch': 64, 'ctx': 512, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.3486, 'decode_s': 1.0222, 'decode_tok_s': 16027.9, 'mean_w': 421.4, 'replay_tok_s': 12429.6, 'replay_w': 373.7, 'replay_cached_frac': 0.9984} {'run_max': 64.0, 'run_at_nominal': 0.667, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 128, 'ctx': 512, 'rep': 1, 'role': 'tail', 'prefill_s': 0.7467, 'decode_s': 1.8759, 'decode_tok_s': 17468.2, 'mean_w': 429.1, 'replay_tok_s': 9300.2, 'replay_w': 294.4, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.667, 'queue_max': 14.0, 'n_poll': 12}
+{'batch': 128, 'ctx': 512, 'rep': 2, 'role': 'tail', 'prefill_s': 1.2111, 'decode_s': 1.5515, 'decode_tok_s': 21120.3, 'mean_w': 408.0, 'replay_tok_s': 10663.8, 'replay_w': 310.6, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.667, 'queue_max': 21.0, 'n_poll': 12}
+{'batch': 128, 'ctx': 512, 'rep': 3, 'role': 'tail', 'prefill_s': 1.1821, 'decode_s': 1.6463, 'decode_tok_s': 19904.2, 'mean_w': 403.4, 'replay_tok_s': 10642.6, 'replay_w': 311.5, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.538, 'queue_max': 18.0, 'n_poll': 13}
+{'batch': 128, 'ctx': 512, 'rep': 4, 'role': 'tail', 'prefill_s': 1.2303, 'decode_s': 1.7944, 'decode_tok_s': 18260.9, 'mean_w': 392.4, 'replay_tok_s': 10642.7, 'replay_w': 312.1, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.462, 'queue_max': 23.0, 'n_poll': 13}
+{'batch': 128, 'ctx': 512, 'rep': 5, 'role': 'tail', 'prefill_s': 1.2032, 'decode_s': 1.6098, 'decode_tok_s': 20354.9, 'mean_w': 401.8, 'replay_tok_s': 9843.6, 'replay_w': 308.2, 'replay_cached_frac': 0.9984} {'run_max': 128.0, 'run_at_nominal': 0.615, 'queue_max': 26.0, 'n_poll': 13}
+{'batch': 256, 'ctx': 512, 'rep': 1, 'role': 'tail', 'prefill_s': 1.9318, 'decode_s': 1.5887, 'decode_tok_s': 41251.9, 'mean_w': 528.9, 'replay_tok_s': 15633.3, 'replay_w': 372.2, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.533, 'queue_max': 51.0, 'n_poll': 15}
+{'batch': 256, 'ctx': 512, 'rep': 2, 'role': 'tail', 'prefill_s': 1.9962, 'decode_s': 1.9213, 'decode_tok_s': 34109.4, 'mean_w': 501.9, 'replay_tok_s': 17910.4, 'replay_w': 402.6, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.375, 'queue_max': 45.0, 'n_poll': 16}
+{'batch': 256, 'ctx': 512, 'rep': 3, 'role': 'tail', 'prefill_s': 1.9787, 'decode_s': 2.2913, 'decode_tok_s': 28602.6, 'mean_w': 468.1, 'replay_tok_s': 15784.5, 'replay_w': 375.4, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.471, 'queue_max': 42.0, 'n_poll': 17}
+{'batch': 256, 'ctx': 512, 'rep': 4, 'role': 'tail', 'prefill_s': 2.0694, 'decode_s': 2.3091, 'decode_tok_s': 28381.1, 'mean_w': 461.7, 'replay_tok_s': 15980.2, 'replay_w': 372.3, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.389, 'queue_max': 49.0, 'n_poll': 18}
+{'batch': 256, 'ctx': 512, 'rep': 5, 'role': 'tail', 'prefill_s': 2.089, 'decode_s': 1.525, 'decode_tok_s': 42974.6, 'mean_w': 537.3, 'replay_tok_s': 16815.4, 'replay_w': 382.5, 'replay_cached_frac': 0.9984} {'run_max': 256.0, 'run_at_nominal': 0.667, 'queue_max': 107.0, 'n_poll': 15}
+{'batch': 512, 'ctx': 512, 'rep': 1, 'role': 'tail', 'prefill_s': 2.9805, 'decode_s': 3.1889, 'decode_tok_s': 41102.3, 'mean_w': 557.5, 'replay_tok_s': 21172.1, 'replay_w': 417.6, 'replay_cached_frac': 0.9984} {'run_max': 512.0, 'run_at_nominal': 0.48, 'queue_max': 190.0, 'n_poll': 25}
+{'batch': 512, 'ctx': 512, 'rep': 2, 'role': 'tail', 'prefill_s': 2.8841, 'decode_s': 3.6612, 'decode_tok_s': 35800.6, 'mean_w': 533.9, 'replay_tok_s': 21133.6, 'replay_w': 426.4, 'replay_cached_frac': 0.9984} {'run_max': 512.0, 'run_at_nominal': 0.542, 'queue_max': 168.0, 'n_poll': 24}
+{'batch': 512, 'ctx': 512, 'rep': 3, 'role': 'tail', 'prefill_s': 3.0491, 'decode_s': 4.0259, 'decode_tok_s': 32557.1, 'mean_w': 517.0, 'replay_tok_s': 21285.5, 'replay_w': 433.6, 'replay_cached_frac': 0.9984} {'run_max': 512.0, 'run_at_nominal': 0.538, 'queue_max': 85.0, 'n_poll': 26}
+{'batch': 512, 'ctx': 512, 'rep': 4, 'role': 'tail', 'prefill_s': 2.9215, 'decode_s': 4.1029, 'decode_tok_s': 31946.2, 'mean_w': 515.5, 'replay_tok_s': 21195.0, 'replay_w': 419.6, 'replay_cached_frac': 0.9984} {'run_max': 512.0, 'run_at_nominal': 0.308, 'queue_max': 266.0, 'n_poll': 26}
+{'batch': 512, 'ctx': 512, 'rep': 5, 'role': 'tail', 'prefill_s': 3.2436, 'decode_s': 3.5973, 'decode_tok_s': 36436.6, 'mean_w': 525.8, 'replay_tok_s': 20494.1, 'replay_w': 411.9, 'replay_cached_frac': 0.9984} {'run_max': 512.0, 'run_at_nominal': 0.481, 'queue_max': 168.0, 'n_poll': 27}
+{'batch': 16, 'ctx': 2048, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.2493, 'decode_s': 0.9385, 'decode_tok_s': 4364.3, 'mean_w': 400.4, 'replay_tok_s': 3854.5, 'replay_w': 322.5, 'replay_cached_frac': 0.9996} {'run_max': 16.0, 'run_at_nominal': 0.8, 'queue_max': 2.0, 'n_poll': 5}
+{'batch': 16, 'ctx': 2048, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.2274, 'decode_s': 0.9328, 'decode_tok_s': 4391.1, 'mean_w': 424.9, 'replay_tok_s': 4048.5, 'replay_w': None, 'replay_cached_frac': 0.9996} {'run_max': 16.0, 'run_at_nominal': 0.833, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 16, 'ctx': 2048, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.2209, 'decode_s': 0.9434, 'decode_tok_s': 4341.7, 'mean_w': 430.2, 'replay_tok_s': 4044.2, 'replay_w': None, 'replay_cached_frac': 0.9996} {'run_max': 16.0, 'run_at_nominal': 0.667, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 16, 'ctx': 2048, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.2231, 'decode_s': 0.9309, 'decode_tok_s': 4400.1, 'mean_w': 435.7, 'replay_tok_s': 4050.5, 'replay_w': None, 'replay_cached_frac': 0.9996} {'run_max': 16.0, 'run_at_nominal': 0.667, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 16, 'ctx': 2048, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.2197, 'decode_s': 0.9362, 'decode_tok_s': 4375.0, 'mean_w': 428.9, 'replay_tok_s': 4025.7, 'replay_w': None, 'replay_cached_frac': 0.9996} {'run_max': 16.0, 'run_at_nominal': 0.667, 'queue_max': 0.0, 'n_poll': 6}
+{'batch': 64, 'ctx': 2048, 'rep': 1, 'role': 'anchor', 'prefill_s': 0.8494, 'decode_s': 1.4802, 'decode_tok_s': 11068.9, 'mean_w': 594.2, 'replay_tok_s': 9169.5, 'replay_w': 433.6, 'replay_cached_frac': 0.9996} {'run_max': 64.0, 'run_at_nominal': 0.545, 'queue_max': 25.0, 'n_poll': 11}
+{'batch': 64, 'ctx': 2048, 'rep': 2, 'role': 'anchor', 'prefill_s': 0.8801, 'decode_s': 1.7669, 'decode_tok_s': 9273.0, 'mean_w': 541.7, 'replay_tok_s': 9224.5, 'replay_w': 426.1, 'replay_cached_frac': 0.9996} {'run_max': 64.0, 'run_at_nominal': 0.667, 'queue_max': 24.0, 'n_poll': 12}
+{'batch': 64, 'ctx': 2048, 'rep': 3, 'role': 'anchor', 'prefill_s': 0.8765, 'decode_s': 1.452, 'decode_tok_s': 11283.5, 'mean_w': 602.6, 'replay_tok_s': 9168.9, 'replay_w': 429.1, 'replay_cached_frac': 0.9996} {'run_max': 64.0, 'run_at_nominal': 0.545, 'queue_max': 26.0, 'n_poll': 11}
+{'batch': 64, 'ctx': 2048, 'rep': 4, 'role': 'anchor', 'prefill_s': 0.8797, 'decode_s': 1.442, 'decode_tok_s': 11361.8, 'mean_w': 598.9, 'replay_tok_s': 9170.6, 'replay_w': 429.0, 'replay_cached_frac': 0.9996} {'run_max': 64.0, 'run_at_nominal': 0.545, 'queue_max': 25.0, 'n_poll': 11}
+{'batch': 64, 'ctx': 2048, 'rep': 5, 'role': 'anchor', 'prefill_s': 0.8771, 'decode_s': 1.4435, 'decode_tok_s': 11350.0, 'mean_w': 598.1, 'replay_tok_s': 8415.2, 'replay_w': 423.1, 'replay_cached_frac': 0.9996} {'run_max': 64.0, 'run_at_nominal': 0.545, 'queue_max': 26.0, 'n_poll': 11}
+{'batch': 128, 'ctx': 2048, 'rep': 1, 'role': 'tail', 'prefill_s': 1.7596, 'decode_s': 2.4054, 'decode_tok_s': 13622.9, 'mean_w': 592.8, 'replay_tok_s': 9716.6, 'replay_w': 430.9, 'replay_cached_frac': 0.9996} {'run_max': 128.0, 'run_at_nominal': 0.579, 'queue_max': 35.0, 'n_poll': 19}
+{'batch': 128, 'ctx': 2048, 'rep': 2, 'role': 'tail', 'prefill_s': 1.8447, 'decode_s': 2.1711, 'decode_tok_s': 15092.5, 'mean_w': 612.1, 'replay_tok_s': 9743.8, 'replay_w': 432.6, 'replay_cached_frac': 0.9996} {'run_max': 128.0, 'run_at_nominal': 0.5, 'queue_max': 61.0, 'n_poll': 18}
+{'batch': 128, 'ctx': 2048, 'rep': 3, 'role': 'tail', 'prefill_s': 1.8392, 'decode_s': 2.1917, 'decode_tok_s': 14950.8, 'mean_w': 609.6, 'replay_tok_s': 9465.9, 'replay_w': 429.8, 'replay_cached_frac': 0.9996} {'run_max': 128.0, 'run_at_nominal': 0.579, 'queue_max': 74.0, 'n_poll': 19}
+{'batch': 128, 'ctx': 2048, 'rep': 4, 'role': 'tail', 'prefill_s': 1.8316, 'decode_s': 2.1626, 'decode_tok_s': 15152.1, 'mean_w': 612.3, 'replay_tok_s': 9827.8, 'replay_w': 434.8, 'replay_cached_frac': 0.9996} {'run_max': 128.0, 'run_at_nominal': 0.5, 'queue_max': 81.0, 'n_poll': 18}
+{'batch': 128, 'ctx': 2048, 'rep': 5, 'role': 'tail', 'prefill_s': 1.8478, 'decode_s': 2.1524, 'decode_tok_s': 15223.8, 'mean_w': 615.8, 'replay_tok_s': 9748.5, 'replay_w': 425.8, 'replay_cached_frac': 0.9996} {'run_max': 128.0, 'run_at_nominal': 0.588, 'queue_max': 58.0, 'n_poll': 17}
+{'batch': 256, 'ctx': 2048, 'rep': 1, 'role': 'tail', 'prefill_s': 3.6788, 'decode_s': 3.6867, 'decode_tok_s': 17776.2, 'mean_w': 623.0, 'replay_tok_s': 12178.6, 'replay_w': 479.3, 'replay_cached_frac': 0.9996} {'run_max': 256.0, 'run_at_nominal': 0.5, 'queue_max': 110.0, 'n_poll': 30}
+{'batch': 256, 'ctx': 2048, 'rep': 2, 'role': 'tail', 'prefill_s': 3.6906, 'decode_s': 3.7005, 'decode_tok_s': 17709.9, 'mean_w': 622.0, 'replay_tok_s': 12072.5, 'replay_w': 481.0, 'replay_cached_frac': 0.9996} {'run_max': 256.0, 'run_at_nominal': 0.467, 'queue_max': 120.0, 'n_poll': 30}
+{'batch': 256, 'ctx': 2048, 'rep': 3, 'role': 'tail', 'prefill_s': 3.7032, 'decode_s': 3.7421, 'decode_tok_s': 17513.3, 'mean_w': 622.8, 'replay_tok_s': 12179.2, 'replay_w': 473.7, 'replay_cached_frac': 0.9996} {'run_max': 256.0, 'run_at_nominal': 0.484, 'queue_max': 134.0, 'n_poll': 31}
+{'batch': 256, 'ctx': 2048, 'rep': 4, 'role': 'tail', 'prefill_s': 3.6908, 'decode_s': 3.7184, 'decode_tok_s': 17624.6, 'mean_w': 619.1, 'replay_tok_s': 12087.6, 'replay_w': 473.5, 'replay_cached_frac': 0.9996} {'run_max': 256.0, 'run_at_nominal': 0.452, 'queue_max': 121.0, 'n_poll': 31}
+{'batch': 256, 'ctx': 2048, 'rep': 5, 'role': 'tail', 'prefill_s': 3.6932, 'decode_s': 3.6915, 'decode_tok_s': 17753.1, 'mean_w': 619.8, 'replay_tok_s': 11947.7, 'replay_w': 468.9, 'replay_cached_frac': 0.9996} {'run_max': 256.0, 'run_at_nominal': 0.548, 'queue_max': 122.0, 'n_poll': 31}
+{'batch': 512, 'ctx': 2048, 'rep': 1, 'role': 'tail', 'prefill_s': 7.3729, 'decode_s': 6.7947, 'decode_tok_s': 19290.3, 'mean_w': 632.7, 'replay_tok_s': 13614.2, 'replay_w': 496.0, 'replay_cached_frac': 0.9996} {'run_max': 512.0, 'run_at_nominal': 0.373, 'queue_max': 313.0, 'n_poll': 59}
+{'batch': 512, 'ctx': 2048, 'rep': 2, 'role': 'tail', 'prefill_s': 7.5021, 'decode_s': 6.9733, 'decode_tok_s': 18796.3, 'mean_w': 623.8, 'replay_tok_s': 13659.4, 'replay_w': 499.1, 'replay_cached_frac': 0.9996} {'run_max': 512.0, 'run_at_nominal': 0.367, 'queue_max': 307.0, 'n_poll': 60}
+{'batch': 512, 'ctx': 2048, 'rep': 3, 'role': 'tail', 'prefill_s': 7.3573, 'decode_s': 6.8251, 'decode_tok_s': 19204.3, 'mean_w': 632.4, 'replay_tok_s': 13417.8, 'replay_w': 493.4, 'replay_cached_frac': 0.9996} {'run_max': 512.0, 'run_at_nominal': 0.362, 'queue_max': 309.0, 'n_poll': 58}
+{'batch': 512, 'ctx': 2048, 'rep': 4, 'role': 'tail', 'prefill_s': 7.3727, 'decode_s': 6.7897, 'decode_tok_s': 19304.5, 'mean_w': 633.2, 'replay_tok_s': 13581.2, 'replay_w': 496.6, 'replay_cached_frac': 0.9996} {'run_max': 512.0, 'run_at_nominal': 0.293, 'queue_max': 298.0, 'n_poll': 58}
+{'batch': 512, 'ctx': 2048, 'rep': 5, 'role': 'tail', 'prefill_s': 7.3401, 'decode_s': 7.0184, 'decode_tok_s': 18675.6, 'mean_w': 630.0, 'replay_tok_s': 13426.2, 'replay_w': 496.2, 'replay_cached_frac': 0.9996} {'run_max': 512.0, 'run_at_nominal': 0.397, 'queue_max': 291.0, 'n_poll': 58}
+{'batch': 16, 'ctx': 8192, 'rep': 1, 'role': 'anchor', 'prefill_s': 1.0328, 'decode_s': 1.3267, 'decode_tok_s': 3087.4, 'mean_w': 591.3, 'replay_tok_s': 2696.5, 'replay_w': 413.8, 'replay_cached_frac': 0.9999} {'run_max': 16.0, 'run_at_nominal': 0.545, 'queue_max': 10.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 8192, 'rep': 2, 'role': 'anchor', 'prefill_s': 1.0137, 'decode_s': 1.325, 'decode_tok_s': 3091.3, 'mean_w': 598.5, 'replay_tok_s': 2706.4, 'replay_w': 414.3, 'replay_cached_frac': 0.9999} {'run_max': 16.0, 'run_at_nominal': 0.636, 'queue_max': 9.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 8192, 'rep': 3, 'role': 'anchor', 'prefill_s': 1.0177, 'decode_s': 1.323, 'decode_tok_s': 3096.0, 'mean_w': 597.2, 'replay_tok_s': 2706.6, 'replay_w': 410.7, 'replay_cached_frac': 0.9999} {'run_max': 16.0, 'run_at_nominal': 0.545, 'queue_max': 9.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 8192, 'rep': 4, 'role': 'anchor', 'prefill_s': 1.0133, 'decode_s': 1.3204, 'decode_tok_s': 3102.1, 'mean_w': 593.6, 'replay_tok_s': 2705.2, 'replay_w': 413.4, 'replay_cached_frac': 0.9999} {'run_max': 16.0, 'run_at_nominal': 0.636, 'queue_max': 9.0, 'n_poll': 11}
+{'batch': 16, 'ctx': 8192, 'rep': 5, 'role': 'anchor', 'prefill_s': 1.0087, 'decode_s': 1.3319, 'decode_tok_s': 3075.3, 'mean_w': 591.8, 'replay_tok_s': 2705.3, 'replay_w': 417.1, 'replay_cached_frac': 0.9999} {'run_max': 16.0, 'run_at_nominal': 0.545, 'queue_max': 9.0, 'n_poll': 11}
+{'batch': 64, 'ctx': 8192, 'rep': 1, 'role': 'anchor', 'prefill_s': 3.9762, 'decode_s': 2.9464, 'decode_tok_s': 5560.7, 'mean_w': 644.6, 'replay_tok_s': 4591.9, 'replay_w': 540.6, 'replay_cached_frac': 0.9999} {'run_max': 64.0, 'run_at_nominal': 0.406, 'queue_max': 46.0, 'n_poll': 32}
+{'batch': 64, 'ctx': 8192, 'rep': 2, 'role': 'anchor', 'prefill_s': 4.0128, 'decode_s': 2.9249, 'decode_tok_s': 5601.6, 'mean_w': 643.3, 'replay_tok_s': 4608.6, 'replay_w': 544.3, 'replay_cached_frac': 0.9999} {'run_max': 64.0, 'run_at_nominal': 0.387, 'queue_max': 47.0, 'n_poll': 31}
+{'batch': 64, 'ctx': 8192, 'rep': 3, 'role': 'anchor', 'prefill_s': 4.0001, 'decode_s': 2.9262, 'decode_tok_s': 5599.1, 'mean_w': 644.2, 'replay_tok_s': 4588.1, 'replay_w': 540.9, 'replay_cached_frac': 0.9999} {'run_max': 64.0, 'run_at_nominal': 0.419, 'queue_max': 47.0, 'n_poll': 31}
+{'batch': 64, 'ctx': 8192, 'rep': 4, 'role': 'anchor', 'prefill_s': 3.9991, 'decode_s': 2.9342, 'decode_tok_s': 5583.9, 'mean_w': 644.5, 'replay_tok_s': 4316.7, 'replay_w': 523.4, 'replay_cached_frac': 0.9999} {'run_max': 64.0, 'run_at_nominal': 0.419, 'queue_max': 47.0, 'n_poll': 31}
+{'batch': 64, 'ctx': 8192, 'rep': 5, 'role': 'anchor', 'prefill_s': 4.0031, 'decode_s': 2.9205, 'decode_tok_s': 5610.0, 'mean_w': 644.7, 'replay_tok_s': 4588.9, 'replay_w': 544.6, 'replay_cached_frac': 0.9999} {'run_max': 64.0, 'run_at_nominal': 0.387, 'queue_max': 47.0, 'n_poll': 31}
+{'batch': 128, 'ctx': 8192, 'rep': 1, 'role': 'tail', 'prefill_s': 7.9983, 'decode_s': 5.2732, 'decode_tok_s': 6214.1, 'mean_w': 656.5, 'replay_tok_s': 4997.5, 'replay_w': 550.0, 'replay_cached_frac': 0.9999} {'run_max': 128.0, 'run_at_nominal': 0.383, 'queue_max': 96.0, 'n_poll': 60}
+{'batch': 128, 'ctx': 8192, 'rep': 2, 'role': 'tail', 'prefill_s': 8.0737, 'decode_s': 5.2255, 'decode_tok_s': 6270.8, 'mean_w': 656.1, 'replay_tok_s': 4968.3, 'replay_w': 545.1, 'replay_cached_frac': 0.9999} {'run_max': 128.0, 'run_at_nominal': 0.361, 'queue_max': 97.0, 'n_poll': 61}
+{'batch': 128, 'ctx': 8192, 'rep': 3, 'role': 'tail', 'prefill_s': 8.092, 'decode_s': 5.2094, 'decode_tok_s': 6290.2, 'mean_w': 656.5, 'replay_tok_s': 5000.7, 'replay_w': 549.7, 'replay_cached_frac': 0.9999} {'run_max': 128.0, 'run_at_nominal': 0.393, 'queue_max': 97.0, 'n_poll': 61}
+{'batch': 128, 'ctx': 8192, 'rep': 4, 'role': 'tail', 'prefill_s': 8.0889, 'decode_s': 5.1855, 'decode_tok_s': 6319.1, 'mean_w': 656.8, 'replay_tok_s': 4988.1, 'replay_w': 547.4, 'replay_cached_frac': 0.9999} {'run_max': 128.0, 'run_at_nominal': 0.367, 'queue_max': 96.0, 'n_poll': 60}
+{'batch': 128, 'ctx': 8192, 'rep': 5, 'role': 'tail', 'prefill_s': 8.0847, 'decode_s': 5.2191, 'decode_tok_s': 6278.5, 'mean_w': 655.3, 'replay_tok_s': 4987.0, 'replay_w': 545.7, 'replay_cached_frac': 0.9999} {'run_max': 128.0, 'run_at_nominal': 0.39, 'queue_max': 96.0, 'n_poll': 59}
+{'batch': 256, 'ctx': 8192, 'rep': 1, 'role': 'tail', 'prefill_s': 16.196, 'decode_s': 9.3895, 'decode_tok_s': 6979.7, 'mean_w': 673.5, 'replay_tok_s': 5426.3, 'replay_w': 570.7, 'replay_cached_frac': 0.9999} {'run_max': 256.0, 'run_at_nominal': 0.386, 'queue_max': 193.0, 'n_poll': 114}
+{'batch': 256, 'ctx': 8192, 'rep': 2, 'role': 'tail', 'prefill_s': 16.1457, 'decode_s': 9.4245, 'decode_tok_s': 6953.8, 'mean_w': 672.7, 'replay_tok_s': 5417.1, 'replay_w': 570.9, 'replay_cached_frac': 0.9999} {'run_max': 256.0, 'run_at_nominal': 0.386, 'queue_max': 197.0, 'n_poll': 114}
+{'batch': 256, 'ctx': 8192, 'rep': 3, 'role': 'tail', 'prefill_s': 16.1464, 'decode_s': 9.5224, 'decode_tok_s': 6882.3, 'mean_w': 671.9, 'replay_tok_s': 5445.4, 'replay_w': 572.0, 'replay_cached_frac': 0.9999} {'run_max': 256.0, 'run_at_nominal': 0.391, 'queue_max': 197.0, 'n_poll': 115}
+{'batch': 256, 'ctx': 8192, 'rep': 4, 'role': 'tail', 'prefill_s': 16.1449, 'decode_s': 9.4284, 'decode_tok_s': 6950.9, 'mean_w': 673.2, 'replay_tok_s': 5382.5, 'replay_w': 562.8, 'replay_cached_frac': 0.9999} {'run_max': 256.0, 'run_at_nominal': 0.345, 'queue_max': 192.0, 'n_poll': 116}
+{'batch': 256, 'ctx': 8192, 'rep': 5, 'role': 'tail', 'prefill_s': 16.1343, 'decode_s': 9.5065, 'decode_tok_s': 6893.8, 'mean_w': 672.1, 'replay_tok_s': 5249.3, 'replay_w': 554.5, 'replay_cached_frac': 0.9999} {'run_max': 256.0, 'run_at_nominal': 0.351, 'queue_max': 196.0, 'n_poll': 114}
+CALIBRATE_TAIL_DONE
+/home/iwosmu/aaai27/repo/harness/calibrate.py:30: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+Token indices sequence length is longer than the specified maximum sequence length for this model (17985 > 16384). Running this sequence through the model will result in indexing errors
+B=8 rep=0   1024:15360 step=4.064 ms P=347.4 W cached=0.9999 run_max=8.0
+B=8 rep=0   4096:12288 step=4.064 ms P=347.9 W cached=0.9999 run_max=8.0
+B=8 rep=0      matched step=4.061 ms P=347.1 W cached=0.9999 run_max=8.0
+B=8 rep=1   4096:12288 step=4.064 ms P=346.4 W cached=0.9999 run_max=8.0
+B=8 rep=1   1024:15360 step=4.068 ms P=347.7 W cached=0.9999 run_max=8.0
+B=8 rep=1      matched step=4.056 ms P=344.9 W cached=0.9999 run_max=8.0
+B=8 rep=2      matched step=4.056 ms P=343.6 W cached=0.9999 run_max=8.0
+B=8 rep=2   1024:15360 step=4.072 ms P=346.9 W cached=0.9999 run_max=8.0
+B=8 rep=2   4096:12288 step=4.060 ms P=346.0 W cached=0.9999 run_max=8.0
+B=8 rep=3      matched step=4.058 ms P=344.5 W cached=0.9999 run_max=8.0
+B=8 rep=3   4096:12288 step=4.066 ms P=343.8 W cached=0.9999 run_max=8.0
+B=8 rep=3   1024:15360 step=4.065 ms P=346.4 W cached=0.9999 run_max=8.0
+B=8 rep=4   4096:12288 step=4.058 ms P=346.2 W cached=0.9999 run_max=8.0
+B=8 rep=4      matched step=4.057 ms P=343.9 W cached=0.9999 run_max=8.0
+B=8 rep=4   1024:15360 step=4.072 ms P=342.9 W cached=0.9999 run_max=8.0
+B=8 rep=5   4096:12288 step=4.066 ms P=344.6 W cached=0.9999 run_max=8.0
+B=8 rep=5      matched step=4.055 ms P=346.9 W cached=0.9999 run_max=8.0
+B=8 rep=5   1024:15360 step=4.073 ms P=346.0 W cached=0.9999 run_max=8.0
+B=8 rep=6      matched step=4.056 ms P=345.2 W cached=0.9999 run_max=8.0
+B=8 rep=6   4096:12288 step=4.069 ms P=344.0 W cached=0.9999 run_max=8.0
+B=8 rep=6   1024:15360 step=4.062 ms P=345.0 W cached=0.9999 run_max=8.0
+B=8 rep=7   1024:15360 step=4.069 ms P=345.5 W cached=0.9999 run_max=8.0
+B=8 rep=7      matched step=4.056 ms P=346.0 W cached=0.9999 run_max=8.0
+B=8 rep=7   4096:12288 step=4.067 ms P=344.3 W cached=0.9999 run_max=8.0
+B=8 rep=8   4096:12288 step=4.059 ms P=345.8 W cached=0.9999 run_max=8.0
+B=8 rep=8      matched step=4.055 ms P=342.6 W cached=0.9999 run_max=8.0
+B=8 rep=8   1024:15360 step=4.065 ms P=345.4 W cached=0.9999 run_max=8.0
+B=8 rep=9   4096:12288 step=4.268 ms P=342.7 W cached=0.9999 run_max=8.0
+B=8 rep=9   1024:15360 step=4.074 ms P=347.0 W cached=0.9999 run_max=8.0
+B=8 rep=9      matched step=4.056 ms P=345.3 W cached=0.9999 run_max=8.0
+B=32 rep=0   4096:12288 step=7.124 ms P=480.7 W cached=0.9999 run_max=32.0
+B=32 rep=0      matched step=7.049 ms P=482.6 W cached=0.9999 run_max=32.0
+B=32 rep=0   1024:15360 step=7.412 ms P=466.0 W cached=0.9999 run_max=32.0
+B=32 rep=1      matched step=7.042 ms P=483.9 W cached=0.9999 run_max=32.0
+B=32 rep=1   4096:12288 step=7.100 ms P=480.8 W cached=0.9999 run_max=32.0
+B=32 rep=1   1024:15360 step=7.303 ms P=469.5 W cached=0.9999 run_max=32.0
+B=32 rep=2   4096:12288 step=7.104 ms P=480.6 W cached=0.9999 run_max=32.0
+B=32 rep=2      matched step=7.047 ms P=483.8 W cached=0.9999 run_max=32.0
+B=32 rep=2   1024:15360 step=7.305 ms P=469.5 W cached=0.9999 run_max=32.0
+B=32 rep=3   4096:12288 step=7.101 ms P=478.8 W cached=0.9999 run_max=32.0
+B=32 rep=3      matched step=7.045 ms P=483.8 W cached=0.9999 run_max=32.0
+B=32 rep=3   1024:15360 step=7.276 ms P=468.9 W cached=0.9999 run_max=32.0
+B=32 rep=4      matched step=7.074 ms P=484.9 W cached=0.9999 run_max=32.0
+B=32 rep=4   1024:15360 step=7.295 ms P=470.9 W cached=0.9999 run_max=32.0
+B=32 rep=4   4096:12288 step=7.102 ms P=482.4 W cached=0.9999 run_max=32.0
+B=32 rep=5      matched step=7.038 ms P=483.9 W cached=0.9999 run_max=32.0
+B=32 rep=5   4096:12288 step=7.088 ms P=480.1 W cached=0.9999 run_max=32.0
+B=32 rep=5   1024:15360 step=7.299 ms P=469.7 W cached=0.9999 run_max=32.0
+B=32 rep=6   4096:12288 step=7.111 ms P=479.0 W cached=0.9999 run_max=32.0
+B=32 rep=6      matched step=7.046 ms P=483.4 W cached=0.9999 run_max=32.0
+B=32 rep=6   1024:15360 step=7.294 ms P=470.6 W cached=0.9999 run_max=32.0
+B=32 rep=7   4096:12288 step=7.099 ms P=481.7 W cached=0.9999 run_max=32.0
+B=32 rep=7   1024:15360 step=7.331 ms P=470.8 W cached=0.9999 run_max=32.0
+B=32 rep=7      matched step=7.038 ms P=483.8 W cached=0.9999 run_max=32.0
+B=32 rep=8      matched step=7.085 ms P=483.7 W cached=0.9999 run_max=32.0
+B=32 rep=8   1024:15360 step=7.295 ms P=471.3 W cached=0.9999 run_max=32.0
+B=32 rep=8   4096:12288 step=7.106 ms P=479.9 W cached=0.9999 run_max=32.0
+B=32 rep=9   4096:12288 step=7.104 ms P=479.8 W cached=0.9999 run_max=32.0
+B=32 rep=9      matched step=7.037 ms P=483.6 W cached=0.9999 run_max=32.0
+B=32 rep=9   1024:15360 step=7.301 ms P=469.8 W cached=0.9999 run_max=32.0
+B=64 rep=0      matched step=10.894 ms P=565.1 W cached=0.9999 run_max=64.0
+B=64 rep=0   4096:12288 step=11.146 ms P=554.9 W cached=0.9999 run_max=64.0
+B=64 rep=0   1024:15360 step=11.125 ms P=556.6 W cached=0.9999 run_max=64.0
+B=64 rep=1      matched step=10.893 ms P=565.1 W cached=0.9999 run_max=64.0
+B=64 rep=1   4096:12288 step=11.167 ms P=553.5 W cached=0.9999 run_max=64.0
+B=64 rep=1   1024:15360 step=11.086 ms P=557.3 W cached=0.9999 run_max=64.0
+B=64 rep=2   1024:15360 step=11.148 ms P=557.6 W cached=0.9999 run_max=64.0
+B=64 rep=2      matched step=10.903 ms P=565.5 W cached=0.9999 run_max=64.0
+B=64 rep=2   4096:12288 step=11.173 ms P=554.4 W cached=0.9999 run_max=64.0
+B=64 rep=3   1024:15360 step=11.098 ms P=557.3 W cached=0.9999 run_max=64.0
+B=64 rep=3   4096:12288 step=11.159 ms P=555.7 W cached=0.9999 run_max=64.0
+B=64 rep=3      matched step=10.858 ms P=567.2 W cached=0.9999 run_max=64.0
+B=64 rep=4   4096:12288 step=11.159 ms P=553.9 W cached=0.9999 run_max=64.0
+B=64 rep=4   1024:15360 step=11.109 ms P=558.2 W cached=0.9999 run_max=64.0
+B=64 rep=4      matched step=11.060 ms P=561.7 W cached=0.9999 run_max=64.0
+B=64 rep=5   4096:12288 step=11.169 ms P=554.2 W cached=0.9999 run_max=64.0
+B=64 rep=5      matched step=11.005 ms P=563.2 W cached=0.9999 run_max=64.0
+B=64 rep=5   1024:15360 step=11.093 ms P=558.8 W cached=0.9999 run_max=64.0
+B=64 rep=6      matched step=10.902 ms P=564.2 W cached=0.9999 run_max=64.0
+B=64 rep=6   4096:12288 step=11.183 ms P=554.6 W cached=0.9999 run_max=64.0
+B=64 rep=6   1024:15360 step=11.082 ms P=557.7 W cached=0.9999 run_max=64.0
+B=64 rep=7   1024:15360 step=11.115 ms P=558.2 W cached=0.9999 run_max=64.0
+B=64 rep=7      matched step=10.901 ms P=565.0 W cached=0.9999 run_max=64.0
+B=64 rep=7   4096:12288 step=11.191 ms P=554.5 W cached=0.9999 run_max=64.0
+B=64 rep=8      matched step=10.904 ms P=565.6 W cached=0.9999 run_max=64.0
+B=64 rep=8   4096:12288 step=11.183 ms P=555.1 W cached=0.9999 run_max=64.0
+B=64 rep=8   1024:15360 step=11.115 ms P=557.4 W cached=0.9999 run_max=64.0
+B=64 rep=9      matched step=10.918 ms P=566.4 W cached=0.9999 run_max=64.0
+B=64 rep=9   4096:12288 step=11.180 ms P=555.3 W cached=0.9999 run_max=64.0
+B=64 rep=9   1024:15360 step=11.221 ms P=556.3 W cached=0.9999 run_max=64.0
+MIXED_CONTEXT_DONE

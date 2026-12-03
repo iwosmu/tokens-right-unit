@@ -1,0 +1,23 @@
+acc matrix loaded from runs/h100_7b/math500.accmatrix_16k.json
+acc matrix: 42 configs x 500 problems (200 draws each)
+b=0 [J] (w=1,L=1024) -> (w=32,L=512)  d=+0.129  95% CI [+0.104, +0.153]  SIG
+b=0 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.203  95% CI [+0.174, +0.233]  SIG
+b=0 [J] (w=1,L=2048) -> (w=32,L=1024)  d=+0.164  95% CI [+0.141, +0.187]  SIG
+b=0 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.204  95% CI [+0.178, +0.232]  SIG
+b=0 [J] (w=1,L=4096) -> (w=64,L=1024)  d=+0.012  95% CI [-0.018, +0.042]  ns
+b=0 [S] (w=1,L=4096) -> (w=32,L=2048)  d=+0.126  95% CI [+0.109, +0.143]  SIG
+b=0 [S] (w=1,L=8192) -> (w=64,L=2048)  d=+0.057  95% CI [+0.036, +0.078]  SIG
+b=0 [J] (w=1,L=16384) -> (w=4,L=4096)  d=+0.004  95% CI [-0.011, +0.018]  ns
+b=0 [S] (w=1,L=16384) -> (w=8,L=4096)  d=+0.038  95% CI [+0.024, +0.051]  SIG
+b=0 [S] (w=2,L=8192) -> (w=8,L=4096)  d=+0.028  95% CI [+0.015, +0.039]  SIG
+b=0 [J] (w=2,L=16384) -> (w=4,L=8192)  d=+0.043  95% CI [+0.037, +0.050]  SIG
+b=0 [S] (w=2,L=16384) -> (w=32,L=4096)  d=+0.052  95% CI [+0.039, +0.065]  SIG
+b=0 [S] (w=4,L=8192) -> (w=32,L=4096)  d=+0.009  95% CI [-0.002, +0.018]  ns
+b=0 [J] (w=4,L=16384) -> (w=8,L=8192)  d=+0.010  95% CI [+0.005, +0.015]  SIG
+b=0 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.010  95% CI [+0.005, +0.015]  SIG
+b=0 [S] (w=8,L=16384) -> (w=32,L=8192)  d=+0.004  95% CI [-0.001, +0.008]  ns
+b=0 [S] (w=16,L=16384) -> (w=64,L=8192)  d=+0.002  95% CI [-0.004, +0.007]  ns
+b=0, attribution=marginal: J-reversals 4/6 significant; s-reversals 8/11 significant (paired bootstrap over 500 problems, B=2000)
+  reselection (500 reps): >=1 J-reversal in 100% of replicates; >=1 s-reversal in 100%
+
+wrote runs/h100_7b/math500.reversal_ci_shelltotal_16k.csv

@@ -1,0 +1,50 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Using the latest cached version of the dataset since Idavidrein/gpqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'gpqa_diamond' at <LOCAL_HF_CACHE> (last modified on Sun Jul 12 16:17:05 2026).
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (16385 > 16384). Running this sequence through the model will result in indexing errors
+acc matrix cached to runs/h100_7b/gpqa_diamond.accmatrix.json
+acc matrix: 42 configs x 198 problems (200 draws each)
+b=0 [J] (w=1,L=1024) -> (w=32,L=512)  d=+0.114  95% CI [+0.080, +0.149]  SIG
+b=0 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.154  95% CI [+0.104, +0.205]  SIG
+b=0 [J] (w=1,L=2048) -> (w=32,L=1024)  d=+0.197  95% CI [+0.157, +0.238]  SIG
+b=0 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.221  95% CI [+0.167, +0.276]  SIG
+b=0 [J] (w=2,L=1024) -> (w=64,L=512)  d=+0.106  95% CI [+0.056, +0.155]  SIG
+b=0 [S] (w=2,L=1024) -> (w=64,L=512)  d=+0.106  95% CI [+0.056, +0.155]  SIG
+b=0 [J] (w=1,L=4096) -> (w=16,L=2048)  d=+0.128  95% CI [+0.096, +0.160]  SIG
+b=0 [S] (w=1,L=4096) -> (w=64,L=2048)  d=+0.164  95% CI [+0.116, +0.214]  SIG
+b=0 [J] (w=1,L=8192) -> (w=8,L=4096)  d=+0.059  95% CI [+0.038, +0.082]  SIG
+b=0 [S] (w=1,L=8192) -> (w=32,L=4096)  d=+0.103  95% CI [+0.073, +0.137]  SIG
+b=0 [S] (w=2,L=16384) -> (w=8,L=8192)  d=+0.023  95% CI [+0.002, +0.044]  SIG
+b=0 [S] (w=4,L=16384) -> (w=32,L=8192)  d=+0.018  95% CI [-0.010, +0.046]  ns
+b=0 [J] (w=8,L=16384) -> (w=32,L=8192)  d=+0.009  95% CI [-0.019, +0.037]  ns
+b=0 [S] (w=8,L=16384) -> (w=32,L=8192)  d=+0.009  95% CI [-0.019, +0.037]  ns
+b=0 [J] (w=16,L=16384) -> (w=32,L=8192)  d=+0.001  95% CI [-0.027, +0.030]  ns
+b=0 [S] (w=16,L=16384) -> (w=64,L=8192)  d=+0.007  95% CI [-0.031, +0.044]  ns
+b=0, attribution=marginal: J-reversals 5/7 significant; s-reversals 6/9 significant (paired bootstrap over 198 problems, B=2000)
+  reselection (500 reps): >=1 J-reversal in 100% of replicates; >=1 s-reversal in 100%
+
+wrote runs/h100_7b/gpqa_diamond.reversal_ci.csv
+acc matrix loaded from runs/h100_7b/gpqa_diamond.accmatrix.json
+acc matrix: 42 configs x 198 problems (200 draws each)
+b=0 [J] (w=1,L=1024) -> (w=32,L=512)  d=+0.114  95% CI [+0.080, +0.149]  SIG
+b=0 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.154  95% CI [+0.104, +0.205]  SIG
+b=0 [J] (w=1,L=2048) -> (w=32,L=1024)  d=+0.197  95% CI [+0.157, +0.238]  SIG
+b=0 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.221  95% CI [+0.167, +0.276]  SIG
+b=0 [J] (w=2,L=1024) -> (w=32,L=512)  d=+0.066  95% CI [+0.034, +0.100]  SIG
+b=0 [S] (w=2,L=1024) -> (w=64,L=512)  d=+0.106  95% CI [+0.056, +0.155]  SIG
+b=0 [J] (w=1,L=4096) -> (w=32,L=2048)  d=+0.152  95% CI [+0.114, +0.193]  SIG
+b=0 [S] (w=1,L=4096) -> (w=64,L=2048)  d=+0.164  95% CI [+0.116, +0.214]  SIG
+b=0 [J] (w=1,L=8192) -> (w=16,L=4096)  d=+0.088  95% CI [+0.064, +0.116]  SIG
+b=0 [S] (w=1,L=8192) -> (w=32,L=4096)  d=+0.103  95% CI [+0.073, +0.137]  SIG
+b=0 [J] (w=1,L=16384) -> (w=4,L=8192)  d=+0.003  95% CI [-0.017, +0.022]  ns
+b=0 [S] (w=2,L=16384) -> (w=8,L=8192)  d=+0.023  95% CI [+0.002, +0.044]  SIG
+b=0 [S] (w=4,L=16384) -> (w=32,L=8192)  d=+0.018  95% CI [-0.010, +0.046]  ns
+b=0 [J] (w=8,L=16384) -> (w=16,L=8192)  d=+0.003  95% CI [-0.022, +0.027]  ns
+b=0 [S] (w=8,L=16384) -> (w=32,L=8192)  d=+0.009  95% CI [-0.019, +0.037]  ns
+b=0 [J] (w=16,L=16384) -> (w=32,L=8192)  d=+0.001  95% CI [-0.027, +0.030]  ns
+b=0 [S] (w=16,L=16384) -> (w=64,L=8192)  d=+0.007  95% CI [-0.031, +0.044]  ns
+b=0, attribution=propshare: J-reversals 5/8 significant; s-reversals 6/9 significant (paired bootstrap over 198 problems, B=2000)
+  reselection (500 reps): >=1 J-reversal in 100% of replicates; >=1 s-reversal in 100%
+
+wrote runs/h100_7b/gpqa_diamond.reversal_ci_propshare.csv
+EXIT:0

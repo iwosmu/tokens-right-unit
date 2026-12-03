@@ -1,0 +1,2 @@
+name, driver_version, power.max_limit [W], clocks.current.sm [MHz], clocks.current.memory [MHz]
+NVIDIA H100, 595.112.07, 700.00 W, 345 MHz, 1593 MHz

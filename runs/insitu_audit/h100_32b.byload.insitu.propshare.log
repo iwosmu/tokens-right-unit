@@ -1,0 +1,74 @@
+acc matrix loaded from runs/insitu_audit/h100_32b.math500.accmatrix_16k.json
+acc matrix: 42 configs x 500 problems (200 draws each)
+b=0 [J] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=0 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=0 [J] (w=1,L=2048) -> (w=32,L=1024)  d=+0.148  95% CI [+0.127, +0.169]  SIG
+b=0 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=0 [J] (w=1,L=4096) -> (w=16,L=2048)  d=+0.056  95% CI [+0.044, +0.069]  SIG
+b=0 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=0 [J] (w=1,L=8192) -> (w=8,L=4096)  d=+0.039  95% CI [+0.030, +0.047]  SIG
+b=0 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=0 [J] (w=1,L=16384) -> (w=4,L=8192)  d=+0.034  95% CI [+0.029, +0.040]  SIG
+b=0 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=0 [J] (w=2,L=16384) -> (w=8,L=8192)  d=+0.041  95% CI [+0.033, +0.048]  SIG
+b=0 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=0 [J] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=0 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=0, attribution=propshare: J-reversals 7/7 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=1 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=1 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=1 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=1 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=1 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=1 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=1 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=1, attribution=propshare: J-reversals 0/0 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=2 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=2 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=2 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=2 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=2 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=2 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=2 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=2, attribution=propshare: J-reversals 0/0 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=4 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=4 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=4 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=4 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=4 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=4 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=4 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=4, attribution=propshare: J-reversals 0/0 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=8 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=8 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=8 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=8 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=8 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=8 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=8 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=8, attribution=propshare: J-reversals 0/0 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=16 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=16 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=16 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=16 [S] (w=1,L=8192) -> (w=32,L=2048)  d=+0.011  95% CI [-0.003, +0.025]  ns
+b=16 [S] (w=1,L=16384) -> (w=64,L=2048)  d=+0.011  95% CI [-0.007, +0.028]  ns
+b=16 [S] (w=2,L=16384) -> (w=8,L=4096)  d=+0.012  95% CI [+0.000, +0.022]  SIG
+b=16 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.005  95% CI [+0.001, +0.008]  SIG
+b=16, attribution=propshare: J-reversals 0/0 significant; s-reversals 4/7 significant (paired bootstrap over 500 problems, B=2000)
+
+b=32 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=32 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=32 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=32, attribution=propshare: J-reversals 0/0 significant; s-reversals 2/3 significant (paired bootstrap over 500 problems, B=2000)
+
+b=64 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.310  95% CI [+0.278, +0.340]  SIG
+b=64 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.171  95% CI [+0.147, +0.195]  SIG
+b=64 [S] (w=1,L=4096) -> (w=64,L=1024)  d=+0.019  95% CI [-0.003, +0.042]  ns
+b=64, attribution=propshare: J-reversals 0/0 significant; s-reversals 2/3 significant (paired bootstrap over 500 problems, B=2000)
+
+wrote runs/insitu_audit/h100_32b.math500.byload_16k.insitu.propshare.csv

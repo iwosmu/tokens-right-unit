@@ -1,0 +1,32 @@
+== 7b
+  baseline rerun byte-identical to: ['h100_7b.math500.byload_16k.baseline.propshare.csv', 'math500.reversal_ci_byload_16k.csv']
+  baseline counts: b=0 J 8/8, b=0 S 8/11, b=1 J 1/1, b=1 S 8/11, b=2 S 8/11, b=4 S 8/11, b=8 S 8/11, b=16 S 8/11, b=32 S 8/11, b=64 S 8/11
+  tailmeasured vs shipped baseline: significance counts changed in 0 (b, unit) cells; frontier picks changed in 6 rows; significance flips on a common row: 0
+    pick b=32 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.129 SIG -> (64,512) +0.203 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.165 SIG -> (64,1024) +0.204 SIG
+    pick b=64 seconds row (1,4096): (16,2048) +0.094 SIG -> (32,2048) +0.126 SIG
+    pick b=64 seconds row (1,8192): (32,2048) +0.032 SIG -> (64,2048) +0.057 SIG
+    pick b=64 seconds row (2,16384): (32,4096) +0.052 SIG -> (64,4096) +0.063 SIG
+  tailmeasured vs September tailpatched: significance counts changed in 0 (b, unit) cells; frontier picks changed in 0 rows; significance flips on a common row: 0
+  tailmeasured_decode: grid missing
+
+== 1p5b
+  baseline rerun byte-identical to: ['h100_1p5b.math500.byload_16k.baseline.propshare.csv', 'math500.reversal_ci_byload_16k.csv']
+  baseline counts: b=0 J 11/11, b=0 S 12/13, b=1 J 7/9, b=1 S 12/13, b=2 J 6/6, b=2 S 12/13, b=4 J 5/5, b=4 S 12/13, b=8 J 1/1, b=8 S 12/13, b=16 S 12/13, b=32 S 12/13, b=64 S 9/10
+  tailmeasured vs shipped baseline: significance counts changed in 1 (b, unit) cells; frontier picks changed in 9 rows; significance flips on a common row: 1
+    count b=64 seconds: 9/10 -> 10/10
+    pick b=16 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (1,4096): (32,2048) +0.221 SIG -> (64,2048) +0.236 SIG
+    pick b=32 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (1,1024): (32,512) +0.172 SIG -> (64,512) +0.195 SIG
+    pick b=64 seconds row (1,2048): (32,1024) +0.214 SIG -> (64,1024) +0.239 SIG
+    pick b=64 seconds row (1,16384): (32,4096) +0.187 SIG -> (64,4096) +0.199 SIG
+    pick b=64 seconds row (2,4096): (32,2048) +0.104 SIG -> (64,2048) +0.120 SIG
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+    pick b=64 seconds row (4,4096): (32,2048) +0.013 ns -> (64,2048) +0.029 SIG
+    flip b=64 seconds row (4,4096): False -> True
+  tailmeasured vs September tailpatched: significance counts changed in 0 (b, unit) cells; frontier picks changed in 1 rows; significance flips on a common row: 0
+    pick b=64 seconds row (2,8192): (32,4096) +0.114 SIG -> (64,4096) +0.126 SIG
+  tailmeasured_decode: grid missing
+

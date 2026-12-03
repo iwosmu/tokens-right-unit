@@ -1,0 +1,28 @@
+energy series: 4 GPUs, 565760 samples
+
+      config    n    wall_s  E_win_kJ  E_marg_kJ
+    (1,2048)  900     16.58     6.025      3.836
+   (32,1024)  900      9.15     3.841      2.637
+   (64,1024)  900      9.94     4.757      3.444
+
+=== pairs: challenger / frontier-row, b=0 ===
+    median = paired-by-problem median ratio (paper estimator);
+    means  = ratio of per-problem means (the estimator the shell
+    prediction is commensurate with). Both rounds pooled, then
+    each round alone. E is the measured window (dedicated) total.
+
+  (1, 2048) -> (64, 1024)   predicted T 0.789 / E 1.239
+      pooled  wall: med 0.604 [0.603,0.605] mean 0.754 [0.735,0.775] n=450  E_window: med 0.788 [0.786,0.792] mean 0.981 [0.957,1.009] n=450
+     round 0  wall: med 0.610 [0.605,0.620] mean 0.748 [0.726,0.773] n=450  E_window: med 0.798 [0.794,0.812] mean 0.974 [0.945,1.007] n=450
+     round 1  wall: med 0.616 [0.609,0.653] mean 0.760 [0.737,0.785] n=450  E_window: med 0.811 [0.797,0.850] mean 0.989 [0.959,1.023] n=450
+
+  (1, 2048) -> (32, 1024)   predicted T 0.714 / E 0.984
+      pooled  wall: med 0.555 [0.554,0.556] mean 0.697 [0.679,0.717] n=450  E_window: med 0.640 [0.638,0.643] mean 0.798 [0.778,0.821] n=450
+     round 0  wall: med 0.560 [0.557,0.573] mean 0.691 [0.671,0.715] n=450  E_window: med 0.648 [0.642,0.657] mean 0.792 [0.768,0.819] n=450
+     round 1  wall: med 0.566 [0.558,0.603] mean 0.702 [0.681,0.726] n=450  E_window: med 0.652 [0.644,0.685] mean 0.804 [0.779,0.832] n=450
+
+  (32, 1024) -> (64, 1024)   predicted T 1.105 / E 1.259
+      pooled  wall: med 1.084 [1.084,1.085] mean 1.082 [1.081,1.083] n=450  E_window: med 1.231 [1.230,1.232] mean 1.230 [1.228,1.232] n=450
+     round 0  wall: med 1.084 [1.083,1.085] mean 1.082 [1.081,1.083] n=450  E_window: med 1.233 [1.232,1.235] mean 1.229 [1.227,1.231] n=450
+     round 1  wall: med 1.085 [1.084,1.085] mean 1.082 [1.081,1.083] n=450  E_window: med 1.234 [1.232,1.235] mean 1.230 [1.228,1.232] n=450
+

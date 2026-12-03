@@ -1,0 +1,201 @@
+{"batch": 0, "ctx": 0, "gen": 0, "rep": 0, "prefill_s": 0.0, "decode_s": 30.0, "decode_tok_s": 0.0, "mean_w": 128.0, "joules": 3819.1, "j_per_decode_tok": 0.0}
+{"batch": 1, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.0321, "decode_s": 2.2031, "decode_tok_s": 116.2, "mean_w": 370.1, "joules": 682.3, "j_per_decode_tok": 2.66505}
+{"batch": 1, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.0225, "decode_s": 2.2019, "decode_tok_s": 116.3, "mean_w": 370.1, "joules": 740.2, "j_per_decode_tok": 2.89133}
+{"batch": 1, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.1495, "decode_s": 2.0764, "decode_tok_s": 123.3, "mean_w": 370.1, "joules": 714.1, "j_per_decode_tok": 2.78949}
+{"batch": 1, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.0182, "decode_s": 2.2075, "decode_tok_s": 116.0, "mean_w": 370.1, "joules": 746.7, "j_per_decode_tok": 2.91677}
+{"batch": 1, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.0186, "decode_s": 2.2096, "decode_tok_s": 115.9, "mean_w": 370.1, "joules": 746.6, "j_per_decode_tok": 2.91624}
+{"batch": 2, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.036, "decode_s": 2.2465, "decode_tok_s": 227.9, "mean_w": 372.5, "joules": 775.1, "j_per_decode_tok": 1.51388}
+{"batch": 2, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.0332, "decode_s": 2.2511, "decode_tok_s": 227.4, "mean_w": 372.5, "joules": 778.4, "j_per_decode_tok": 1.52028}
+{"batch": 2, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.0359, "decode_s": 2.243, "decode_tok_s": 228.3, "mean_w": 372.5, "joules": 775.8, "j_per_decode_tok": 1.51531}
+{"batch": 2, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.0331, "decode_s": 2.2668, "decode_tok_s": 225.9, "mean_w": 372.5, "joules": 798.5, "j_per_decode_tok": 1.55958}
+{"batch": 2, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.0332, "decode_s": 2.2462, "decode_tok_s": 227.9, "mean_w": 372.5, "joules": 766.9, "j_per_decode_tok": 1.49776}
+{"batch": 4, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.0618, "decode_s": 2.2737, "decode_tok_s": 450.4, "mean_w": 377.4, "joules": 825.6, "j_per_decode_tok": 0.80624}
+{"batch": 4, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.0595, "decode_s": 2.2769, "decode_tok_s": 449.7, "mean_w": 377.4, "joules": 818.2, "j_per_decode_tok": 0.79904}
+{"batch": 4, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.0562, "decode_s": 2.2836, "decode_tok_s": 448.4, "mean_w": 377.4, "joules": 815.0, "j_per_decode_tok": 0.79592}
+{"batch": 4, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.0553, "decode_s": 2.2828, "decode_tok_s": 448.6, "mean_w": 377.4, "joules": 823.8, "j_per_decode_tok": 0.80453}
+{"batch": 4, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.0577, "decode_s": 2.2749, "decode_tok_s": 450.1, "mean_w": 377.4, "joules": 827.4, "j_per_decode_tok": 0.80798}
+{"batch": 8, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.1122, "decode_s": 2.3236, "decode_tok_s": 881.4, "mean_w": 387.0, "joules": 903.9, "j_per_decode_tok": 0.44134}
+{"batch": 8, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.109, "decode_s": 2.3253, "decode_tok_s": 880.8, "mean_w": 387.0, "joules": 910.8, "j_per_decode_tok": 0.44472}
+{"batch": 8, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.1085, "decode_s": 2.3339, "decode_tok_s": 877.5, "mean_w": 387.0, "joules": 908.7, "j_per_decode_tok": 0.4437}
+{"batch": 8, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.1048, "decode_s": 2.3323, "decode_tok_s": 878.1, "mean_w": 387.0, "joules": 912.6, "j_per_decode_tok": 0.4456}
+{"batch": 8, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.1085, "decode_s": 2.3326, "decode_tok_s": 878.0, "mean_w": 387.0, "joules": 912.2, "j_per_decode_tok": 0.4454}
+{"batch": 16, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.221, "decode_s": 2.3096, "decode_tok_s": 1773.5, "mean_w": 405.3, "joules": 1056.2, "j_per_decode_tok": 0.25785}
+{"batch": 16, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.2128, "decode_s": 2.3232, "decode_tok_s": 1763.1, "mean_w": 405.3, "joules": 1054.6, "j_per_decode_tok": 0.25748}
+{"batch": 16, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.215, "decode_s": 2.3236, "decode_tok_s": 1762.8, "mean_w": 405.3, "joules": 1052.8, "j_per_decode_tok": 0.25703}
+{"batch": 16, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.2172, "decode_s": 2.3129, "decode_tok_s": 1770.9, "mean_w": 405.3, "joules": 1061.3, "j_per_decode_tok": 0.2591}
+{"batch": 16, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.2166, "decode_s": 2.3112, "decode_tok_s": 1772.2, "mean_w": 405.3, "joules": 1059.9, "j_per_decode_tok": 0.25877}
+{"batch": 32, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.421, "decode_s": 2.4769, "decode_tok_s": 3307.4, "mean_w": 439.3, "joules": 1386.5, "j_per_decode_tok": 0.16925}
+{"batch": 32, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.4229, "decode_s": 2.6646, "decode_tok_s": 3074.3, "mean_w": 439.3, "joules": 1446.7, "j_per_decode_tok": 0.1766}
+{"batch": 32, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.4207, "decode_s": 2.4679, "decode_tok_s": 3319.4, "mean_w": 439.3, "joules": 1378.0, "j_per_decode_tok": 0.16821}
+{"batch": 32, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.4279, "decode_s": 2.4585, "decode_tok_s": 3332.1, "mean_w": 439.3, "joules": 1372.0, "j_per_decode_tok": 0.16748}
+{"batch": 32, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.4239, "decode_s": 2.4621, "decode_tok_s": 3327.3, "mean_w": 439.3, "joules": 1366.1, "j_per_decode_tok": 0.16677}
+{"batch": 64, "ctx": 512, "gen": 256, "rep": 0, "prefill_s": 0.8413, "decode_s": 2.7242, "decode_tok_s": 6014.3, "mean_w": 497.9, "joules": 1971.1, "j_per_decode_tok": 0.1203}
+{"batch": 64, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 0.8393, "decode_s": 2.7161, "decode_tok_s": 6032.3, "mean_w": 497.9, "joules": 1980.7, "j_per_decode_tok": 0.12089}
+{"batch": 64, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 0.8444, "decode_s": 2.7141, "decode_tok_s": 6036.5, "mean_w": 497.9, "joules": 1981.2, "j_per_decode_tok": 0.12092}
+{"batch": 64, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 0.8394, "decode_s": 2.723, "decode_tok_s": 6016.9, "mean_w": 497.9, "joules": 1969.0, "j_per_decode_tok": 0.12018}
+{"batch": 64, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 0.8511, "decode_s": 2.7129, "decode_tok_s": 6039.3, "mean_w": 497.9, "joules": 1973.5, "j_per_decode_tok": 0.12045}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 1.7786, "decode_s": 3.3655, "decode_tok_s": 9736.5, "mean_w": 551.5, "joules": 1856.0, "j_per_decode_tok": 0.05664, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 1.8802, "decode_s": 3.0991, "decode_tok_s": 10573.5, "mean_w": 562.7, "joules": 1743.9, "j_per_decode_tok": 0.05322, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 1.8811, "decode_s": 3.1093, "decode_tok_s": 10538.8, "mean_w": 555.3, "joules": 1726.6, "j_per_decode_tok": 0.05269, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 1.8895, "decode_s": 3.0941, "decode_tok_s": 10590.6, "mean_w": 563.4, "joules": 1743.2, "j_per_decode_tok": 0.0532, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 5, "prefill_s": 1.9205, "decode_s": 3.0803, "decode_tok_s": 10638.1, "mean_w": 563.4, "joules": 1735.5, "j_per_decode_tok": 0.05296, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 6, "prefill_s": 1.757, "decode_s": 3.5143, "decode_tok_s": 9324.2, "mean_w": 549.5, "joules": 1931.2, "j_per_decode_tok": 0.05893, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 7, "prefill_s": 1.8718, "decode_s": 3.0908, "decode_tok_s": 10601.6, "mean_w": 549.7, "joules": 1699.0, "j_per_decode_tok": 0.05185, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 8, "prefill_s": 1.8617, "decode_s": 3.1177, "decode_tok_s": 10510.2, "mean_w": 548.5, "joules": 1710.0, "j_per_decode_tok": 0.05218, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 9, "prefill_s": 1.8641, "decode_s": 3.1035, "decode_tok_s": 10558.5, "mean_w": 550.8, "joules": 1709.3, "j_per_decode_tok": 0.05216, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 512, "gen": 256, "rep": 10, "prefill_s": 1.8957, "decode_s": 3.0737, "decode_tok_s": 10660.6, "mean_w": 538.0, "joules": 1653.7, "j_per_decode_tok": 0.05047, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 3.7147, "decode_s": 4.4104, "decode_tok_s": 14859.5, "mean_w": 684.9, "joules": 3020.8, "j_per_decode_tok": 0.04609, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 3.7403, "decode_s": 4.3791, "decode_tok_s": 14965.7, "mean_w": 673.0, "joules": 2947.1, "j_per_decode_tok": 0.04497, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 3.7332, "decode_s": 4.3981, "decode_tok_s": 14901.1, "mean_w": 684.1, "joules": 3008.6, "j_per_decode_tok": 0.04591, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 3.7222, "decode_s": 4.4084, "decode_tok_s": 14866.0, "mean_w": 681.5, "joules": 3004.2, "j_per_decode_tok": 0.04584, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 5, "prefill_s": 3.7135, "decode_s": 4.4241, "decode_tok_s": 14813.3, "mean_w": 680.2, "joules": 3009.3, "j_per_decode_tok": 0.04592, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 6, "prefill_s": 3.6979, "decode_s": 4.5831, "decode_tok_s": 14299.5, "mean_w": 666.5, "joules": 3054.5, "j_per_decode_tok": 0.04661, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 7, "prefill_s": 3.7115, "decode_s": 4.5207, "decode_tok_s": 14496.7, "mean_w": 673.0, "joules": 3042.2, "j_per_decode_tok": 0.04642, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 8, "prefill_s": 3.6953, "decode_s": 4.3992, "decode_tok_s": 14897.2, "mean_w": 674.5, "joules": 2967.2, "j_per_decode_tok": 0.04528, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 9, "prefill_s": 3.6829, "decode_s": 4.4113, "decode_tok_s": 14856.5, "mean_w": 672.1, "joules": 2964.8, "j_per_decode_tok": 0.04524, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 512, "gen": 256, "rep": 10, "prefill_s": 3.6808, "decode_s": 4.423, "decode_tok_s": 14817.2, "mean_w": 666.9, "joules": 2949.7, "j_per_decode_tok": 0.04501, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 1, "prefill_s": 7.7706, "decode_s": 6.6386, "decode_tok_s": 19743.9, "mean_w": 685.1, "joules": 4548.2, "j_per_decode_tok": 0.0347, "source": "measured-decode:6481197:r0"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 2, "prefill_s": 7.3928, "decode_s": 7.0367, "decode_tok_s": 18627.0, "mean_w": 668.6, "joules": 4704.6, "j_per_decode_tok": 0.03589, "source": "measured-decode:6481197:r0"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 3, "prefill_s": 7.3734, "decode_s": 6.9979, "decode_tok_s": 18730.3, "mean_w": 676.3, "joules": 4732.7, "j_per_decode_tok": 0.03611, "source": "measured-decode:6481197:r0"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 4, "prefill_s": 7.4022, "decode_s": 7.1216, "decode_tok_s": 18404.8, "mean_w": 691.5, "joules": 4924.3, "j_per_decode_tok": 0.03757, "source": "measured-decode:6481197:r0"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 5, "prefill_s": 7.4519, "decode_s": 6.9389, "decode_tok_s": 18889.5, "mean_w": 680.0, "joules": 4718.3, "j_per_decode_tok": 0.036, "source": "measured-decode:6481197:r0"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 6, "prefill_s": 7.635, "decode_s": 6.7019, "decode_tok_s": 19557.4, "mean_w": 673.9, "joules": 4516.6, "j_per_decode_tok": 0.03446, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 7, "prefill_s": 7.2963, "decode_s": 7.1974, "decode_tok_s": 18211.0, "mean_w": 685.5, "joules": 4934.1, "j_per_decode_tok": 0.03764, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 8, "prefill_s": 7.3186, "decode_s": 6.9838, "decode_tok_s": 18768.1, "mean_w": 696.1, "joules": 4861.5, "j_per_decode_tok": 0.03709, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 9, "prefill_s": 7.3536, "decode_s": 7.0005, "decode_tok_s": 18723.3, "mean_w": 665.3, "joules": 4657.5, "j_per_decode_tok": 0.03553, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 512, "gen": 256, "rep": 10, "prefill_s": 7.3443, "decode_s": 7.0849, "decode_tok_s": 18500.3, "mean_w": 686.4, "joules": 4863.0, "j_per_decode_tok": 0.0371, "source": "measured-decode:6481203:r1"}
+{"batch": 1, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.0581, "decode_s": 2.2119, "decode_tok_s": 115.7, "mean_w": 371.8, "joules": 811.4, "j_per_decode_tok": 3.16965}
+{"batch": 1, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.0555, "decode_s": 2.2252, "decode_tok_s": 115.0, "mean_w": 371.8, "joules": 799.3, "j_per_decode_tok": 3.12222}
+{"batch": 1, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.0578, "decode_s": 2.2502, "decode_tok_s": 113.8, "mean_w": 371.8, "joules": 795.8, "j_per_decode_tok": 3.10866}
+{"batch": 1, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.0549, "decode_s": 2.222, "decode_tok_s": 115.2, "mean_w": 371.8, "joules": 805.9, "j_per_decode_tok": 3.148}
+{"batch": 1, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.0547, "decode_s": 2.2277, "decode_tok_s": 114.9, "mean_w": 371.8, "joules": 804.0, "j_per_decode_tok": 3.14061}
+{"batch": 2, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.1067, "decode_s": 2.2789, "decode_tok_s": 224.7, "mean_w": 375.9, "joules": 881.2, "j_per_decode_tok": 1.72103}
+{"batch": 2, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.1057, "decode_s": 2.2796, "decode_tok_s": 224.6, "mean_w": 375.9, "joules": 883.0, "j_per_decode_tok": 1.72462}
+{"batch": 2, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.1049, "decode_s": 2.2748, "decode_tok_s": 225.1, "mean_w": 375.9, "joules": 886.7, "j_per_decode_tok": 1.73193}
+{"batch": 2, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.107, "decode_s": 2.2836, "decode_tok_s": 224.2, "mean_w": 375.9, "joules": 871.6, "j_per_decode_tok": 1.70241}
+{"batch": 2, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.105, "decode_s": 2.2768, "decode_tok_s": 224.9, "mean_w": 375.9, "joules": 877.2, "j_per_decode_tok": 1.71329}
+{"batch": 4, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.2077, "decode_s": 2.3312, "decode_tok_s": 439.3, "mean_w": 384.0, "joules": 1031.1, "j_per_decode_tok": 1.00695}
+{"batch": 4, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.2118, "decode_s": 2.3305, "decode_tok_s": 439.4, "mean_w": 384.0, "joules": 1030.1, "j_per_decode_tok": 1.00591}
+{"batch": 4, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.2145, "decode_s": 2.332, "decode_tok_s": 439.1, "mean_w": 384.0, "joules": 1024.7, "j_per_decode_tok": 1.00073}
+{"batch": 4, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.2104, "decode_s": 2.3316, "decode_tok_s": 439.2, "mean_w": 384.0, "joules": 1026.8, "j_per_decode_tok": 1.00277}
+{"batch": 4, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.2105, "decode_s": 2.3322, "decode_tok_s": 439.1, "mean_w": 384.0, "joules": 1028.8, "j_per_decode_tok": 1.00467}
+{"batch": 8, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.4219, "decode_s": 2.432, "decode_tok_s": 842.1, "mean_w": 399.2, "joules": 1284.4, "j_per_decode_tok": 0.62717}
+{"batch": 8, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.4189, "decode_s": 2.4376, "decode_tok_s": 840.2, "mean_w": 399.2, "joules": 1283.0, "j_per_decode_tok": 0.62645}
+{"batch": 8, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.4153, "decode_s": 2.4444, "decode_tok_s": 837.8, "mean_w": 399.2, "joules": 1282.5, "j_per_decode_tok": 0.62623}
+{"batch": 8, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.4208, "decode_s": 2.4275, "decode_tok_s": 843.7, "mean_w": 399.2, "joules": 1293.2, "j_per_decode_tok": 0.63145}
+{"batch": 8, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.4199, "decode_s": 2.436, "decode_tok_s": 840.7, "mean_w": 399.2, "joules": 1293.5, "j_per_decode_tok": 0.6316}
+{"batch": 16, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.8422, "decode_s": 2.5322, "decode_tok_s": 1617.6, "mean_w": 426.9, "joules": 1695.2, "j_per_decode_tok": 0.41387}
+{"batch": 16, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.839, "decode_s": 2.5389, "decode_tok_s": 1613.3, "mean_w": 426.9, "joules": 1704.0, "j_per_decode_tok": 0.416}
+{"batch": 16, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.836, "decode_s": 2.5356, "decode_tok_s": 1615.4, "mean_w": 426.9, "joules": 1711.2, "j_per_decode_tok": 0.41777}
+{"batch": 16, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.8358, "decode_s": 2.5282, "decode_tok_s": 1620.1, "mean_w": 426.9, "joules": 1714.2, "j_per_decode_tok": 0.4185}
+{"batch": 16, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.8452, "decode_s": 2.5206, "decode_tok_s": 1625.0, "mean_w": 426.9, "joules": 1703.0, "j_per_decode_tok": 0.41578}
+{"batch": 32, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 1.694, "decode_s": 2.8618, "decode_tok_s": 2862.6, "mean_w": 472.9, "joules": 2524.7, "j_per_decode_tok": 0.30819}
+{"batch": 32, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 1.6966, "decode_s": 3.0249, "decode_tok_s": 2708.2, "mean_w": 472.9, "joules": 2535.7, "j_per_decode_tok": 0.30954}
+{"batch": 32, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 1.6963, "decode_s": 2.8571, "decode_tok_s": 2867.2, "mean_w": 472.9, "joules": 2510.6, "j_per_decode_tok": 0.30647}
+{"batch": 32, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 1.6996, "decode_s": 2.9613, "decode_tok_s": 2766.3, "mean_w": 472.9, "joules": 2560.4, "j_per_decode_tok": 0.31255}
+{"batch": 32, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 5.8535, "decode_s": 0.0, "decode_tok_s": 8192000000.0, "mean_w": 472.9, "joules": 2264.5, "j_per_decode_tok": 0.27643}
+{"batch": 64, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 3.3884, "decode_s": 3.4824, "decode_tok_s": 4704.8, "mean_w": 539.7, "joules": 4171.7, "j_per_decode_tok": 0.25462}
+{"batch": 64, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 3.3902, "decode_s": 3.4655, "decode_tok_s": 4727.8, "mean_w": 539.7, "joules": 4168.5, "j_per_decode_tok": 0.25442}
+{"batch": 64, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 3.3897, "decode_s": 3.4887, "decode_tok_s": 4696.3, "mean_w": 539.7, "joules": 4171.7, "j_per_decode_tok": 0.25462}
+{"batch": 64, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 3.3935, "decode_s": 3.4635, "decode_tok_s": 4730.5, "mean_w": 539.7, "joules": 4188.0, "j_per_decode_tok": 0.25562}
+{"batch": 64, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 3.4096, "decode_s": 3.4624, "decode_tok_s": 4732.0, "mean_w": 539.7, "joules": 4172.6, "j_per_decode_tok": 0.25467}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 6.8388, "decode_s": 4.7137, "decode_tok_s": 6951.6, "mean_w": 602.9, "joules": 2842.1, "j_per_decode_tok": 0.08673, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 6.9269, "decode_s": 4.6416, "decode_tok_s": 7059.7, "mean_w": 605.4, "joules": 2810.0, "j_per_decode_tok": 0.08575, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 6.919, "decode_s": 4.6734, "decode_tok_s": 7011.6, "mean_w": 606.0, "joules": 2832.2, "j_per_decode_tok": 0.08643, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 6.9274, "decode_s": 4.6677, "decode_tok_s": 7020.2, "mean_w": 600.2, "joules": 2801.5, "j_per_decode_tok": 0.0855, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 5, "prefill_s": 6.9204, "decode_s": 4.6565, "decode_tok_s": 7037.1, "mean_w": 609.0, "joules": 2835.7, "j_per_decode_tok": 0.08654, "source": "measured-decode:6481197:r0"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 6, "prefill_s": 6.8018, "decode_s": 4.7211, "decode_tok_s": 6940.7, "mean_w": 595.7, "joules": 2812.3, "j_per_decode_tok": 0.08583, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 7, "prefill_s": 6.8896, "decode_s": 4.628, "decode_tok_s": 7080.3, "mean_w": 590.7, "joules": 2733.9, "j_per_decode_tok": 0.08343, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 8, "prefill_s": 6.8721, "decode_s": 4.6473, "decode_tok_s": 7051.0, "mean_w": 594.0, "joules": 2760.6, "j_per_decode_tok": 0.08425, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 9, "prefill_s": 6.8618, "decode_s": 4.6522, "decode_tok_s": 7043.5, "mean_w": 595.8, "joules": 2771.6, "j_per_decode_tok": 0.08458, "source": "measured-decode:6481203:r1"}
+{"batch": 128, "ctx": 2048, "gen": 256, "rep": 10, "prefill_s": 6.8667, "decode_s": 4.606, "decode_tok_s": 7114.2, "mean_w": 596.1, "joules": 2745.8, "j_per_decode_tok": 0.0838, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 13.8512, "decode_s": 7.1551, "decode_tok_s": 9159.4, "mean_w": 684.5, "joules": 4897.7, "j_per_decode_tok": 0.07473, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 13.8755, "decode_s": 7.1695, "decode_tok_s": 9140.9, "mean_w": 685.6, "joules": 4915.5, "j_per_decode_tok": 0.075, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 13.8701, "decode_s": 7.1662, "decode_tok_s": 9145.1, "mean_w": 690.3, "joules": 4946.5, "j_per_decode_tok": 0.07548, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 13.8582, "decode_s": 7.1708, "decode_tok_s": 9139.3, "mean_w": 685.4, "joules": 4915.2, "j_per_decode_tok": 0.075, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 5, "prefill_s": 13.8756, "decode_s": 7.1427, "decode_tok_s": 9175.3, "mean_w": 683.1, "joules": 4879.1, "j_per_decode_tok": 0.07445, "source": "measured-decode:6481197:r0"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 6, "prefill_s": 13.7314, "decode_s": 7.1022, "decode_tok_s": 9227.6, "mean_w": 686.7, "joules": 4876.9, "j_per_decode_tok": 0.07442, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 7, "prefill_s": 13.7678, "decode_s": 7.0966, "decode_tok_s": 9234.8, "mean_w": 685.8, "joules": 4867.1, "j_per_decode_tok": 0.07427, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 8, "prefill_s": 13.7542, "decode_s": 7.1416, "decode_tok_s": 9176.7, "mean_w": 683.6, "joules": 4881.8, "j_per_decode_tok": 0.07449, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 9, "prefill_s": 13.756, "decode_s": 7.1012, "decode_tok_s": 9228.8, "mean_w": 684.3, "joules": 4859.2, "j_per_decode_tok": 0.07415, "source": "measured-decode:6481203:r1"}
+{"batch": 256, "ctx": 2048, "gen": 256, "rep": 10, "prefill_s": 13.7581, "decode_s": 7.0626, "decode_tok_s": 9279.3, "mean_w": 683.4, "joules": 4826.9, "j_per_decode_tok": 0.07365, "source": "measured-decode:6481203:r1"}
+{"batch": 512, "ctx": 2048, "gen": 256, "rep": 0, "prefill_s": 0.0, "decode_s": 11.8632, "decode_tok_s": 11048.6, "mean_w": 689.4, "joules": 8178.3, "j_per_decode_tok": 0.0624, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 512, "ctx": 2048, "gen": 256, "rep": 1, "prefill_s": 0.0, "decode_s": 11.8632, "decode_tok_s": 11048.6, "mean_w": 689.4, "joules": 8178.3, "j_per_decode_tok": 0.0624, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 512, "ctx": 2048, "gen": 256, "rep": 2, "prefill_s": 0.0, "decode_s": 11.8632, "decode_tok_s": 11048.6, "mean_w": 689.4, "joules": 8178.3, "j_per_decode_tok": 0.0624, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 512, "ctx": 2048, "gen": 256, "rep": 3, "prefill_s": 0.0, "decode_s": 11.8632, "decode_tok_s": 11048.6, "mean_w": 689.4, "joules": 8178.3, "j_per_decode_tok": 0.0624, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 512, "ctx": 2048, "gen": 256, "rep": 4, "prefill_s": 0.0, "decode_s": 11.8632, "decode_tok_s": 11048.6, "mean_w": 689.4, "joules": 8178.3, "j_per_decode_tok": 0.0624, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 1, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 0.2477, "decode_s": 2.274, "decode_tok_s": 112.6, "mean_w": 378.5, "joules": 1029.7, "j_per_decode_tok": 4.02232}
+{"batch": 1, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 0.2465, "decode_s": 2.2756, "decode_tok_s": 112.5, "mean_w": 378.5, "joules": 1023.3, "j_per_decode_tok": 3.99726}
+{"batch": 1, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 0.2476, "decode_s": 2.2713, "decode_tok_s": 112.7, "mean_w": 378.5, "joules": 1024.2, "j_per_decode_tok": 4.0007}
+{"batch": 1, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 0.2482, "decode_s": 2.2714, "decode_tok_s": 112.7, "mean_w": 378.5, "joules": 1026.4, "j_per_decode_tok": 4.00949}
+{"batch": 1, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 0.249, "decode_s": 2.2678, "decode_tok_s": 112.9, "mean_w": 378.5, "joules": 1021.2, "j_per_decode_tok": 3.98919}
+{"batch": 2, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 0.4801, "decode_s": 2.3762, "decode_tok_s": 215.5, "mean_w": 388.7, "joules": 1288.1, "j_per_decode_tok": 2.51586}
+{"batch": 2, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 0.4828, "decode_s": 2.3737, "decode_tok_s": 215.7, "mean_w": 388.7, "joules": 1296.5, "j_per_decode_tok": 2.53227}
+{"batch": 2, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 0.4848, "decode_s": 2.3717, "decode_tok_s": 215.9, "mean_w": 388.7, "joules": 1296.9, "j_per_decode_tok": 2.53292}
+{"batch": 2, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 0.4834, "decode_s": 2.3707, "decode_tok_s": 216.0, "mean_w": 388.7, "joules": 1291.3, "j_per_decode_tok": 2.5221}
+{"batch": 2, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 0.4804, "decode_s": 2.3719, "decode_tok_s": 215.9, "mean_w": 388.7, "joules": 1299.1, "j_per_decode_tok": 2.53728}
+{"batch": 4, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 0.953, "decode_s": 2.5335, "decode_tok_s": 404.2, "mean_w": 407.6, "joules": 1716.6, "j_per_decode_tok": 1.67639}
+{"batch": 4, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 0.9459, "decode_s": 2.5506, "decode_tok_s": 401.5, "mean_w": 407.6, "joules": 1733.7, "j_per_decode_tok": 1.69303}
+{"batch": 4, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 0.9459, "decode_s": 2.542, "decode_tok_s": 402.8, "mean_w": 407.6, "joules": 1704.5, "j_per_decode_tok": 1.66456}
+{"batch": 4, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 0.95, "decode_s": 2.5415, "decode_tok_s": 402.9, "mean_w": 407.6, "joules": 1712.5, "j_per_decode_tok": 1.67239}
+{"batch": 4, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 0.9493, "decode_s": 2.5312, "decode_tok_s": 404.5, "mean_w": 407.6, "joules": 1714.1, "j_per_decode_tok": 1.67396}
+{"batch": 8, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 1.881, "decode_s": 2.8414, "decode_tok_s": 720.8, "mean_w": 439.6, "joules": 2542.8, "j_per_decode_tok": 1.2416}
+{"batch": 8, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 1.8908, "decode_s": 2.8139, "decode_tok_s": 727.8, "mean_w": 439.6, "joules": 2537.6, "j_per_decode_tok": 1.23905}
+{"batch": 8, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 1.8883, "decode_s": 2.8328, "decode_tok_s": 723.0, "mean_w": 439.6, "joules": 2547.2, "j_per_decode_tok": 1.24373}
+{"batch": 8, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 1.8927, "decode_s": 2.8143, "decode_tok_s": 727.7, "mean_w": 439.6, "joules": 2546.5, "j_per_decode_tok": 1.24343}
+{"batch": 8, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 1.8862, "decode_s": 2.8306, "decode_tok_s": 723.5, "mean_w": 439.6, "joules": 2559.3, "j_per_decode_tok": 1.24966}
+{"batch": 16, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 3.7588, "decode_s": 3.2666, "decode_tok_s": 1253.9, "mean_w": 487.7, "joules": 4174.2, "j_per_decode_tok": 1.0191}
+{"batch": 16, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 3.7617, "decode_s": 3.2819, "decode_tok_s": 1248.1, "mean_w": 487.7, "joules": 4158.4, "j_per_decode_tok": 1.01524}
+{"batch": 16, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 3.7489, "decode_s": 3.2776, "decode_tok_s": 1249.7, "mean_w": 487.7, "joules": 4182.9, "j_per_decode_tok": 1.02121}
+{"batch": 16, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 3.7554, "decode_s": 10.7688, "decode_tok_s": 380.4, "mean_w": 487.7, "joules": 5217.6, "j_per_decode_tok": 1.27383}
+{"batch": 16, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 6.2489, "decode_s": 0.7924, "decode_tok_s": 5169.3, "mean_w": 487.7, "joules": 4167.7, "j_per_decode_tok": 1.0175}
+{"batch": 32, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 7.5065, "decode_s": 4.3322, "decode_tok_s": 1891.0, "mean_w": 548.0, "joules": 7505.5, "j_per_decode_tok": 0.9162}
+{"batch": 32, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 7.5247, "decode_s": 4.3201, "decode_tok_s": 1896.2, "mean_w": 548.0, "joules": 7509.3, "j_per_decode_tok": 0.91667}
+{"batch": 32, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 7.495, "decode_s": 4.3269, "decode_tok_s": 1893.3, "mean_w": 548.0, "joules": 7512.2, "j_per_decode_tok": 0.91702}
+{"batch": 32, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 7.474, "decode_s": 4.3865, "decode_tok_s": 1867.5, "mean_w": 548.0, "joules": 7536.9, "j_per_decode_tok": 0.92003}
+{"batch": 32, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 7.5018, "decode_s": 4.3586, "decode_tok_s": 1879.5, "mean_w": 548.0, "joules": 7538.5, "j_per_decode_tok": 0.92023}
+{"batch": 64, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 15.0084, "decode_s": 6.4061, "decode_tok_s": 2557.6, "mean_w": 608.5, "joules": 14242.6, "j_per_decode_tok": 0.8693}
+{"batch": 64, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 14.9763, "decode_s": 6.445, "decode_tok_s": 2542.1, "mean_w": 608.5, "joules": 14328.3, "j_per_decode_tok": 0.87453}
+{"batch": 64, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 14.969, "decode_s": 6.4331, "decode_tok_s": 2546.8, "mean_w": 608.5, "joules": 14284.5, "j_per_decode_tok": 0.87186}
+{"batch": 64, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 17.4019, "decode_s": 5.1091, "decode_tok_s": 3206.8, "mean_w": 608.5, "joules": 14432.4, "j_per_decode_tok": 0.88088}
+{"batch": 64, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 14.9909, "decode_s": 6.4262, "decode_tok_s": 2549.6, "mean_w": 608.5, "joules": 14281.2, "j_per_decode_tok": 0.87165}
+{"batch": 128, "ctx": 8192, "gen": 256, "rep": 0, "prefill_s": 0.0, "decode_s": 10.756, "decode_tok_s": 3046.5, "mean_w": 656.6, "joules": 7062.0, "j_per_decode_tok": 0.21551, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 128, "ctx": 8192, "gen": 256, "rep": 1, "prefill_s": 0.0, "decode_s": 10.756, "decode_tok_s": 3046.5, "mean_w": 656.6, "joules": 7062.0, "j_per_decode_tok": 0.21551, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 128, "ctx": 8192, "gen": 256, "rep": 2, "prefill_s": 0.0, "decode_s": 10.756, "decode_tok_s": 3046.5, "mean_w": 656.6, "joules": 7062.0, "j_per_decode_tok": 0.21551, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 128, "ctx": 8192, "gen": 256, "rep": 3, "prefill_s": 0.0, "decode_s": 10.756, "decode_tok_s": 3046.5, "mean_w": 656.6, "joules": 7062.0, "j_per_decode_tok": 0.21551, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 128, "ctx": 8192, "gen": 256, "rep": 4, "prefill_s": 0.0, "decode_s": 10.756, "decode_tok_s": 3046.5, "mean_w": 656.6, "joules": 7062.0, "j_per_decode_tok": 0.21551, "source": "insitu:calib_only", "flag": "engine cannot hold nominal batch; in-situ model row"}
+{"batch": 1, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 1.3691, "decode_s": 2.481, "decode_tok_s": 103.2, "mean_w": 402.6, "joules": 1976.2, "j_per_decode_tok": 7.71943}
+{"batch": 1, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 1.3547, "decode_s": 2.484, "decode_tok_s": 103.1, "mean_w": 402.6, "joules": 1985.2, "j_per_decode_tok": 7.75458}
+{"batch": 1, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 1.3627, "decode_s": 2.4968, "decode_tok_s": 102.5, "mean_w": 402.6, "joules": 1960.3, "j_per_decode_tok": 7.65734}
+{"batch": 1, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 1.3707, "decode_s": 2.4766, "decode_tok_s": 103.4, "mean_w": 402.6, "joules": 1965.7, "j_per_decode_tok": 7.67832}
+{"batch": 1, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 1.3556, "decode_s": 2.4878, "decode_tok_s": 102.9, "mean_w": 402.6, "joules": 1969.4, "j_per_decode_tok": 7.69282}
+{"batch": 2, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 2.6736, "decode_s": 2.7735, "decode_tok_s": 184.6, "mean_w": 430.9, "joules": 3047.5, "j_per_decode_tok": 5.95218}
+{"batch": 2, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 2.6591, "decode_s": 2.7795, "decode_tok_s": 184.2, "mean_w": 430.9, "joules": 3025.0, "j_per_decode_tok": 5.90817}
+{"batch": 2, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 2.6593, "decode_s": 2.7667, "decode_tok_s": 185.1, "mean_w": 430.9, "joules": 3031.7, "j_per_decode_tok": 5.9212}
+{"batch": 2, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 2.6742, "decode_s": 2.7749, "decode_tok_s": 184.5, "mean_w": 430.9, "joules": 3056.9, "j_per_decode_tok": 5.97055}
+{"batch": 2, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 2.6626, "decode_s": 2.7759, "decode_tok_s": 184.4, "mean_w": 430.9, "joules": 3017.9, "j_per_decode_tok": 5.89429}
+{"batch": 4, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 5.302, "decode_s": 3.2567, "decode_tok_s": 314.4, "mean_w": 473.9, "joules": 5175.9, "j_per_decode_tok": 5.05454}
+{"batch": 4, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 5.3002, "decode_s": 3.3058, "decode_tok_s": 309.8, "mean_w": 473.9, "joules": 5203.6, "j_per_decode_tok": 5.08166}
+{"batch": 4, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 5.3256, "decode_s": 3.2729, "decode_tok_s": 312.9, "mean_w": 473.9, "joules": 5196.3, "j_per_decode_tok": 5.07455}
+{"batch": 4, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 5.2964, "decode_s": 3.351, "decode_tok_s": 305.6, "mean_w": 473.9, "joules": 5245.5, "j_per_decode_tok": 5.12256}
+{"batch": 4, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 5.2969, "decode_s": 3.3173, "decode_tok_s": 308.7, "mean_w": 473.9, "joules": 5179.2, "j_per_decode_tok": 5.05781}
+{"batch": 8, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 13.6455, "decode_s": 1.208, "decode_tok_s": 1695.4, "mean_w": 528.3, "joules": 9483.5, "j_per_decode_tok": 4.6306}
+{"batch": 8, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 10.5832, "decode_s": 4.2523, "decode_tok_s": 481.6, "mean_w": 528.3, "joules": 9486.0, "j_per_decode_tok": 4.63183}
+{"batch": 8, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 10.5432, "decode_s": 4.353, "decode_tok_s": 470.5, "mean_w": 528.3, "joules": 9536.0, "j_per_decode_tok": 4.65625}
+{"batch": 8, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 10.5642, "decode_s": 4.2873, "decode_tok_s": 477.7, "mean_w": 528.3, "joules": 9494.0, "j_per_decode_tok": 4.63573}
+{"batch": 8, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 10.592, "decode_s": 4.2828, "decode_tok_s": 478.2, "mean_w": 528.3, "joules": 9523.5, "j_per_decode_tok": 4.65017}
+{"batch": 16, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 20.9978, "decode_s": 6.3418, "decode_tok_s": 645.9, "mean_w": 583.6, "joules": 18209.7, "j_per_decode_tok": 4.44572}
+{"batch": 16, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 21.0918, "decode_s": 6.2437, "decode_tok_s": 656.0, "mean_w": 583.6, "joules": 18211.7, "j_per_decode_tok": 4.4462}
+{"batch": 16, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 21.0559, "decode_s": 6.2573, "decode_tok_s": 654.6, "mean_w": 583.6, "joules": 18158.7, "j_per_decode_tok": 4.43328}
+{"batch": 16, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 21.0435, "decode_s": 9.0682, "decode_tok_s": 451.7, "mean_w": 583.6, "joules": 18627.9, "j_per_decode_tok": 4.54783}
+{"batch": 16, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 21.0564, "decode_s": 6.2536, "decode_tok_s": 655.0, "mean_w": 583.6, "joules": 18214.2, "j_per_decode_tok": 4.44682}
+{"batch": 32, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 42.0349, "decode_s": 12.4956, "decode_tok_s": 655.6, "mean_w": 628.5, "joules": 36676.1, "j_per_decode_tok": 4.47706}
+{"batch": 32, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 42.1125, "decode_s": 12.2659, "decode_tok_s": 667.9, "mean_w": 628.5, "joules": 36561.1, "j_per_decode_tok": 4.46302}
+{"batch": 32, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 42.0352, "decode_s": 12.4963, "decode_tok_s": 655.6, "mean_w": 628.5, "joules": 36677.9, "j_per_decode_tok": 4.47728}
+{"batch": 32, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 49.4988, "decode_s": 5.0177, "decode_tok_s": 1632.6, "mean_w": 628.5, "joules": 36677.0, "j_per_decode_tok": 4.47717}
+{"batch": 32, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 41.9156, "decode_s": 12.5885, "decode_tok_s": 650.8, "mean_w": 628.5, "joules": 36667.8, "j_per_decode_tok": 4.47605}
+{"batch": 64, "ctx": 32768, "gen": 256, "rep": 0, "prefill_s": 84.2805, "decode_s": 27.1817, "decode_tok_s": 602.8, "mean_w": 658.8, "joules": 73022.3, "j_per_decode_tok": 4.45693}
+{"batch": 64, "ctx": 32768, "gen": 256, "rep": 1, "prefill_s": 84.2047, "decode_s": 22.333, "decode_tok_s": 733.6, "mean_w": 658.8, "joules": 72312.7, "j_per_decode_tok": 4.41362}
+{"batch": 64, "ctx": 32768, "gen": 256, "rep": 2, "prefill_s": 84.0732, "decode_s": 25.9884, "decode_tok_s": 630.4, "mean_w": 658.8, "joules": 72872.1, "j_per_decode_tok": 4.44776}
+{"batch": 64, "ctx": 32768, "gen": 256, "rep": 3, "prefill_s": 84.083, "decode_s": 22.4887, "decode_tok_s": 728.5, "mean_w": 658.8, "joules": 72308.3, "j_per_decode_tok": 4.41335}
+{"batch": 64, "ctx": 32768, "gen": 256, "rep": 4, "prefill_s": 86.6975, "decode_s": 19.835, "decode_tok_s": 826.0, "mean_w": 658.8, "joules": 72307.6, "j_per_decode_tok": 4.41331}

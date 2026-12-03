@@ -1,0 +1,25 @@
+P5 serving paired intervals
+command: .venv/bin/python runs/p5_intervals.py --input runs/p5/serve.5554100.jsonl --resamples 100000 --seed 20260726
+seed: 20260726
+resamples: 100000
+bootstrap: paired percentile over common query indices; NumPy PCG64
+confidence: 95.0%
+quantiles: numpy.quantile(method="linear")
+python: 3.14.6
+numpy: 2.5.1
+input: runs/p5/serve.5554100.jsonl
+common queries across static, static8, controller: 120
+SLO threshold: 90.0 s
+
+Observed arm checks
+static: accuracy 116/120 (96.667%), SLO 66/120 (55.000%), median latency 83.736 s
+static8: accuracy 115/120 (95.833%), SLO 90/120 (75.000%), median latency 53.025 s
+
+Paper-ready estimates: static8 - static
+SLO attainment difference (pp): +20.0 [+10.8, +29.2]
+Median latency difference (s): -30.7 [-48.7, -17.3]
+Median latency ratio (static8/static): 0.633 [0.477, 0.758]
+Accuracy difference (pp): -0.8 [-4.2, +1.7]
+
+Static8 accuracy Wilson 95.0% CI: 95.8% [90.6%, 98.2%] (115/120)
+Wilson lower bound (90.616%) is below the 92.0% target.

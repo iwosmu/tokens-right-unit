@@ -1,0 +1,28 @@
+controller:
+  n=120  accuracy=92.5%  SLO=73.3%  median_latency=54.9 s
+  realized_rate=0.143/s  b_seen median/max=88.5/172
+  actions: 104×(8,8192) + 16×(64,4096)
+  board_energy=0.465 MJ
+static:
+  n=120  accuracy=94.2%  SLO=46.7%  median_latency=101.9 s
+  realized_rate=0.143/s  b_seen median/max=104.5/249
+  actions: 120×(16,8192)
+  board_energy=0.531 MJ
+static8:
+  n=120  accuracy=93.3%  SLO=82.5%  median_latency=40.9 s
+  realized_rate=0.143/s  b_seen median/max=34/80
+  actions: 120×(8,8192)
+  board_energy=0.401 MJ
+static32:
+  n=120  accuracy=90.8%  SLO=89.2%  median_latency=69.1 s
+  realized_rate=0.143/s  b_seen median/max=191/550
+  actions: 120×(32,4096)
+  board_energy=0.556 MJ
+
+Pairwise deltas:
+static - controller: accuracy +1.7 pp; SLO -26.7 pp; median latency +47.0 s (+85.7%); rate -0.000/s; energy +0.066 MJ (+14.2%)
+static8 - controller: accuracy +0.8 pp; SLO +9.2 pp; median latency -14.0 s (-25.5%); rate +0.000/s; energy -0.064 MJ (-13.7%)
+static32 - controller: accuracy -1.7 pp; SLO +15.8 pp; median latency +14.2 s (+25.9%); rate -0.000/s; energy +0.091 MJ (+19.7%)
+static8 - static: accuracy -0.8 pp; SLO +35.8 pp; median latency -61.0 s (-59.9%); rate +0.000/s; energy -0.130 MJ (-24.5%)
+static32 - static: accuracy -3.3 pp; SLO +42.5 pp; median latency -32.8 s (-32.2%); rate -0.000/s; energy +0.025 MJ (+4.8%)
+static32 - static8: accuracy -2.5 pp; SLO +6.7 pp; median latency +28.2 s (+68.9%); rate -0.000/s; energy +0.155 MJ (+38.7%)

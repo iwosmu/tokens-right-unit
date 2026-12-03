@@ -1,0 +1,76 @@
+# H100 GPU-hour accounting for the full campaign (SLURM `sacct`, anonymized).
+# Query: sacct -X -P --format=JobIDRaw,JobName,Elapsed,AllocTRES,State over the
+# campaign window; user/account/cluster columns removed for anonymity.
+# GPU-hours = allocated GPUs x elapsed wall-clock, summed over the 66 jobs with
+# nonzero GPU time (failed and timed-out jobs consumed real GPU time and are
+# counted; TIMEOUT rows are >24h generation jobs resubmitted by the watchdog).
+#
+# JobID | JobName | Elapsed | GPUs | State | GPU-h
+5477681 | gen-7b | 00:02:12 | 1 | FAILED | 0.04
+5477682 | gen-1p5b | 00:02:12 | 1 | FAILED | 0.04
+5477683 | gen-14b | 00:02:42 | 1 | FAILED | 0.04
+5477684 | gen-qwen8b | 00:02:27 | 1 | FAILED | 0.04
+5477685 | gen-32b | 00:04:22 | 2 | FAILED | 0.15
+5477686 | calib-7b | 05:28:46 | 4 | COMPLETED | 21.92
+5477830 | gen-7b | 00:00:32 | 1 | FAILED | 0.01
+5477831 | gen-1p5b | 00:00:27 | 1 | FAILED | 0.01
+5477832 | gen-14b | 00:01:27 | 1 | FAILED | 0.02
+5477833 | gen-qwen8b | 00:00:47 | 1 | FAILED | 0.01
+5477834 | gen-32b | 00:01:38 | 2 | FAILED | 0.05
+5477842 | gen-7b | 18:45:24 | 1 | COMPLETED | 18.76
+5477848 | gen-1p5b | 11:59:39 | 1 | CANCELLED | 11.99
+5477849 | gen-14b | 1-00:00:01 | 1 | TIMEOUT | 24.00
+5477850 | gen-qwen8b | 11:59:39 | 1 | CANCELLED | 11.99
+5477851 | gen-32b | 1-00:00:01 | 2 | TIMEOUT | 48.00
+5478555 | gen-7b-L2048 | 02:39:36 | 1 | COMPLETED | 2.66
+5478556 | gen-7b-L8192 | 03:44:49 | 1 | COMPLETED | 3.75
+5478575 | gen-llama8b | 1-00:00:09 | 1 | TIMEOUT | 24.00
+5478950 | calibrate | 01:52:09 | 4 | COMPLETED | 7.48
+5479015 | gen-7b-L2048r | 00:27:07 | 1 | CANCELLED | 0.45
+5479016 | gen-7b-L8192r | 00:27:07 | 1 | CANCELLED | 0.45
+5479064 | gen-1p5b | 10:23:48 | 1 | COMPLETED | 10.40
+5479065 | gen-qwen8b | 1-00:00:16 | 1 | TIMEOUT | 24.00
+5479066 | gen-7b-L2048r | 00:12:53 | 1 | COMPLETED | 0.21
+5479067 | gen-7b-L8192r | 00:46:13 | 1 | COMPLETED | 0.77
+5479851 | gen-7b | 00:00:56 | 1 | COMPLETED | 0.02
+5480614 | gen-1p5b | 00:01:39 | 1 | COMPLETED | 0.03
+5480684 | gen-14b | 14:40:33 | 1 | FAILED | 14.68
+5480688 | gen-32b | 00:47:40 | 2 | COMPLETED | 1.59
+5480690 | gen-32b | 00:43:10 | 2 | COMPLETED | 1.44
+5480733 | gen-llama8b | 04:56:44 | 1 | COMPLETED | 4.95
+5480749 | gen-qwen8b | 1-00:00:10 | 1 | TIMEOUT | 24.00
+5481195 | gen-14b | 02:42:13 | 1 | COMPLETED | 2.70
+5481735 | cost-val | 01:07:05 | 4 | COMPLETED | 4.47
+5481994 | gen-qwen8b | 23:57:57 | 1 | FAILED | 23.97
+5483274 | p5-serve | 00:31:40 | 4 | COMPLETED | 2.11
+5483531 | gen-qwen8b | 05:36:18 | 1 | CANCELLED | 5.61
+5483706 | gen-qwen8b | 03:55:24 | 1 | CANCELLED | 3.92
+5484082 | gen-qwen8b | 00:13:13 | 1 | FAILED | 0.22
+5484120 | gen-qwen8b | 00:00:49 | 1 | FAILED | 0.01
+5484133 | gen-qwen8b | 00:00:27 | 1 | FAILED | 0.01
+5484154 | gen-qwen8b | 00:00:31 | 1 | FAILED | 0.01
+5484185 | gen-qwen8b | 00:00:27 | 1 | FAILED | 0.01
+5484199 | gen-qwen8b | 00:00:52 | 1 | FAILED | 0.01
+5484226 | gen-qwen8b | 1-00:00:23 | 1 | TIMEOUT | 24.01
+5491352 | rm-score | 00:00:28 | 1 | FAILED | 0.01
+5491357 | rm-score | 00:00:29 | 1 | FAILED | 0.01
+5491363 | gen-qwen8b | 1-00:00:07 | 1 | TIMEOUT | 24.00
+5491370 | rm-score | 10:31:07 | 1 | CANCELLED | 10.52
+5493789 | rm-score | 02:20:53 | 1 | COMPLETED | 2.35
+5493790 | rm-score | 00:01:21 | 1 | COMPLETED | 0.02
+5497203 | gen-qwen8b | 1-00:00:12 | 1 | TIMEOUT | 24.00
+5503881 | gen-qwen8b | 09:57:15 | 1 | COMPLETED | 9.95
+5554099 | cost-val | 01:44:06 | 4 | FAILED | 6.94
+5554100 | p5-serve | 00:40:56 | 4 | FAILED | 2.73
+5558134 | occ-val | 00:00:01 | 4 | FAILED | 0.00
+5558167 | occ-val | 00:17:06 | 4 | CANCELLED | 1.14
+5558286 | occ-val | 01:36:17 | 4 | FAILED | 6.42
+5560997 | occ-val | 01:03:20 | 4 | COMPLETED | 4.22
+5561057 | p5-rep | 00:42:13 | 4 | COMPLETED | 2.81
+5562514 | p5-four | 00:55:31 | 4 | COMPLETED | 3.70
+5562531 | p5-four1 | 00:55:11 | 1 | COMPLETED | 0.92
+5563637 | occ-b0 | 05:04:16 | 4 | COMPLETED | 20.28
+5563638 | costval16k | 02:13:46 | 1 | COMPLETED | 2.23
+5563639 | occ-b0-1p5b | 02:26:40 | 1 | COMPLETED | 2.44
+#
+# TOTAL: 449.7 GPU-hours across 66 jobs (reported in the paper as ~450)

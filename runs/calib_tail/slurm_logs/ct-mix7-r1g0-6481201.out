@@ -1,0 +1,44 @@
+CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0 node=r10-6
+Cuda compilation tools, release 12.8, V12.8.61
+Build cuda_12.8.r12.8/compiler.35404655_0
+sglang 0.5.9 httpx 0.28.1
+preflight ok: CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0
+split layout: role mix7 round 1 position 0
+WARN: cannot lock clocks (no root) — recording actual clocks instead; report in paper
+pre-analysis sha256 verified: runs/calib_tail/PREANALYSIS.md 13b34ca04eece018761dac3ad2f632398187a62d1b4ea5273dff84397c1fd611
+pre-analysis sha256 verified: runs/mixed_context/PREANALYSIS.md daa7a7a7a15e81489bb4ff8b5a5f1a1236782aa60605df220ae3fdc9b9a6c7be
+round 1: launched mix7 server gpu=0 uuid=GPU-7bc6bde1-4e79-649d-5499-87b717e451cb port=23352 model=deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+round 1: server gpu=0 healthy on :23352
+round 1: shard mix7 on gpu=0 port=23352
+round 1 done rc=0
+    engine-side step ratio (scheduler log): 1.0025 (n=10)
+    untrimmed-window power ratio: 0.9949
+  B=32 spread 1024:15360: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 15.723 ms, power 524.1 W
+    rho_step   = 1.0094  95% [1.0066, 1.0111]  equivalent within 2%; per GPU-round 1.0094
+    rho_power  = 0.9939  95% [0.9933, 0.9945]  equivalent within 2%; per GPU-round 0.9939
+    rho_energy = 1.0032  95% [1.0008, 1.0047]  equivalent within 2%; per GPU-round 1.0032
+    engine-side step ratio (scheduler log): 1.0102 (n=10)
+    untrimmed-window power ratio: 0.9947
+  B=32 spread 4096:12288: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 15.723 ms, power 524.1 W
+    rho_step   = 1.0143  95% [1.0112, 1.0171]  equivalent within 2%; per GPU-round 1.0143
+    rho_power  = 0.9900  95% [0.9895, 0.9904]  equivalent within 2%; per GPU-round 0.9900
+    rho_energy = 1.0041  95% [1.0012, 1.0066]  equivalent within 2%; per GPU-round 1.0041
+    engine-side step ratio (scheduler log): 1.0150 (n=10)
+    untrimmed-window power ratio: 0.9912
+  B=64 spread 1024:15360: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 23.259 ms, power 600.2 W
+    rho_step   = 0.9986  95% [0.9974, 0.9998]  equivalent within 2%; per GPU-round 0.9986
+    rho_power  = 1.0015  95% [0.9985, 1.0046]  equivalent within 2%; per GPU-round 1.0015
+    rho_energy = 1.0001  95% [0.9971, 1.0031]  equivalent within 2%; per GPU-round 1.0001
+    engine-side step ratio (scheduler log): 0.9983 (n=10)
+    untrimmed-window power ratio: 1.0016
+  B=64 spread 4096:12288: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 23.259 ms, power 600.2 W
+    rho_step   = 0.9993  95% [0.9982, 1.0005]  equivalent within 2%; per GPU-round 0.9993
+    rho_power  = 0.9993  95% [0.9960, 1.0021]  equivalent within 2%; per GPU-round 0.9993
+    rho_energy = 0.9986  95% [0.9963, 1.0009]  equivalent within 2%; per GPU-round 0.9986
+    engine-side step ratio (scheduler log): 0.9995 (n=10)
+    untrimmed-window power ratio: 0.9995
+  7b step: outcome 1: equivalent within 2% at every batch size and spread
+  7b power: outcome 1: equivalent within 2% at every batch size and spread
+
+== 1p5b: no result files
+DONE calib_tail_mixed rc=0

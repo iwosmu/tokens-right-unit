@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Compute-Optimal Test-Time Scaling: When Are Tokens the Right Unit?"
+authors:
+  - family-names: Smura
+    given-names: Iwo
+    affiliation: Wrocław University of Science and Technology
+  - family-names: Kajdanowicz
+    given-names: Tomasz Jan
+    affiliation: Wrocław University of Science and Technology
+repository-code: "https://github.com/iwosmu/tokens-right-unit"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Compute-Optimal Test-Time Scaling: When Are Tokens the Right Unit?"
+  authors:
+    - family-names: Smura
+      given-names: Iwo
+    - family-names: Kajdanowicz
+      given-names: Tomasz Jan
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027

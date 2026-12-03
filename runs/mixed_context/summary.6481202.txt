@@ -1,0 +1,42 @@
+== 7b  job 6481202
+   shard r1.g1 job 6481202 gpu GPU-01cd4b12-c74c-0edb-13ae-ae94a3471427 served deepseek-ai/DeepSeek-R1-Distill-Qwen-7B kv_budget 1201907 complete=True server log ok
+  B=8 spread 1024:15360: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 10.304 ms, power 405.1 W
+    rho_step   = 1.0066  95% [1.0013, 1.0167]  equivalent within 2%; per GPU-round 1.0066
+    rho_power  = 0.9935  95% [0.9840, 0.9989]  equivalent within 2%; per GPU-round 0.9935
+    rho_energy = 0.9998  95% [0.9985, 1.0010]  equivalent within 2%; per GPU-round 0.9998
+    engine-side step ratio (scheduler log): 1.0016 (n=10)
+    untrimmed-window power ratio: 0.9934
+  B=8 spread 4096:12288: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 10.304 ms, power 405.1 W
+    rho_step   = 1.0049  95% [1.0045, 1.0053]  equivalent within 2%; per GPU-round 1.0049
+    rho_power  = 0.9956  95% [0.9945, 0.9965]  equivalent within 2%; per GPU-round 0.9956
+    rho_energy = 1.0005  95% [0.9994, 1.0015]  equivalent within 2%; per GPU-round 1.0005
+    engine-side step ratio (scheduler log): 1.0027 (n=10)
+    untrimmed-window power ratio: 0.9961
+  B=32 spread 1024:15360: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 15.683 ms, power 529.3 W
+    rho_step   = 1.0107  95% [1.0094, 1.0123]  equivalent within 2%; per GPU-round 1.0107
+    rho_power  = 0.9940  95% [0.9924, 0.9955]  equivalent within 2%; per GPU-round 0.9940
+    rho_energy = 1.0047  95% [1.0032, 1.0061]  equivalent within 2%; per GPU-round 1.0047
+    engine-side step ratio (scheduler log): 1.0101 (n=10)
+    untrimmed-window power ratio: 0.9948
+  B=32 spread 4096:12288: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 15.683 ms, power 529.3 W
+    rho_step   = 1.0152  95% [1.0144, 1.0160]  equivalent within 2%; per GPU-round 1.0152
+    rho_power  = 0.9901  95% [0.9889, 0.9913]  equivalent within 2%; per GPU-round 0.9901
+    rho_energy = 1.0051  95% [1.0036, 1.0068]  equivalent within 2%; per GPU-round 1.0051
+    engine-side step ratio (scheduler log): 1.0151 (n=10)
+    untrimmed-window power ratio: 0.9911
+  B=64 spread 1024:15360: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 23.244 ms, power 605.8 W
+    rho_step   = 0.9979  95% [0.9966, 0.9991]  equivalent within 2%; per GPU-round 0.9979
+    rho_power  = 1.0057  95% [1.0036, 1.0080]  equivalent within 2%; per GPU-round 1.0057
+    rho_energy = 1.0037  95% [1.0014, 1.0061]  equivalent within 2%; per GPU-round 1.0037
+    engine-side step ratio (scheduler log): 0.9978 (n=10)
+    untrimmed-window power ratio: 1.0055
+  B=64 spread 4096:12288: 10 valid repetitions in 1 GPU-rounds (0 invalid); matched step 23.244 ms, power 605.8 W
+    rho_step   = 0.9994  95% [0.9979, 1.0005]  equivalent within 2%; per GPU-round 0.9994
+    rho_power  = 1.0046  95% [1.0017, 1.0074]  equivalent within 2%; per GPU-round 1.0046
+    rho_energy = 1.0040  95% [1.0015, 1.0064]  equivalent within 2%; per GPU-round 1.0040
+    engine-side step ratio (scheduler log): 0.9987 (n=10)
+    untrimmed-window power ratio: 1.0047
+  7b step: outcome 1: equivalent within 2% at every batch size and spread
+  7b power: outcome 1: equivalent within 2% at every batch size and spread
+
+== 1p5b: no result files

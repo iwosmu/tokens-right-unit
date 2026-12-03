@@ -1,0 +1,45 @@
+scripts/figures.py working tree against HEAD: no difference
+
+Does the (a) regeneration reproduce a shipped figure? (PNG, pixel by pixel)
+  worktree version on the shipped grid against paper repo figs (camera-ready): same size (995, 579); pixels that differ 15643 of 576105 (max channel difference 255)
+
+Plotted series: largest detected gain (accuracy points) per b; None = open marker (no reversal detected)
+  panel 7b
+    latency (dashed, squares)                  a_shipped        b=0:20.4 b=1:20.4 b=2:20.4 b=4:20.4 b=8:20.4 b=16:20.4 b=32:20.4 b=64:16.4
+    latency (dashed, squares)                  b_m1             b=0:20.4 b=1:20.4 b=2:20.4 b=4:20.4 b=8:20.4 b=16:20.4 b=32:20.4 b=64:20.4
+    latency (dashed, squares)                  c_m1_anchornorm  b=0:20.4 b=1:20.4 b=2:20.4 b=4:20.4 b=8:20.4 b=16:20.4 b=32:20.4 b=64:20.4
+    slot-share energy (solid, circles)         a_shipped        b=0:16.4 b=1:1.7 b=2:open b=4:open b=8:open b=16:open b=32:open b=64:open
+    slot-share energy (solid, circles)         b_m1             b=0:16.4 b=1:1.7 b=2:open b=4:open b=8:open b=16:open b=32:open b=64:open
+    slot-share energy (solid, circles)         c_m1_anchornorm  b=0:16.4 b=1:1.7 b=2:open b=4:open b=8:open b=16:open b=32:open b=64:open
+    whole-instance energy (dotted, triangles)  a_shipped        b=0:16.4 b=1:16.4 b=2:16.4 b=4:20.3 b=8:20.3 b=16:20.3 b=32:20.4 b=64:16.4
+    whole-instance energy (dotted, triangles)  b_m1             b=0:16.4 b=1:16.4 b=2:20.3 b=4:20.3 b=8:20.3 b=16:20.4 b=32:20.4 b=64:20.4
+    whole-instance energy (dotted, triangles)  c_m1_anchornorm  b=0:16.4 b=1:16.4 b=2:20.3 b=4:20.3 b=8:20.3 b=16:20.4 b=32:20.4 b=64:20.4
+  panel 1p5b
+    latency (dashed, squares)                  a_shipped        b=0:23.9 b=1:23.9 b=2:23.9 b=4:23.9 b=8:23.9 b=16:23.9 b=32:23.9 b=64:22.1
+    latency (dashed, squares)                  b_m1             b=0:23.9 b=1:23.9 b=2:23.9 b=4:23.9 b=8:23.9 b=16:23.9 b=32:23.9 b=64:23.9
+    latency (dashed, squares)                  c_m1_anchornorm  b=0:23.9 b=1:23.9 b=2:23.9 b=4:23.9 b=8:23.9 b=16:23.9 b=32:23.9 b=64:23.9
+    slot-share energy (solid, circles)         a_shipped        b=0:21.4 b=1:13.8 b=2:8.5 b=4:4.4 b=8:0.6 b=16:open b=32:open b=64:open
+    slot-share energy (solid, circles)         b_m1             b=0:21.4 b=1:13.8 b=2:8.5 b=4:4.4 b=8:0.6 b=16:open b=32:open b=64:open
+    slot-share energy (solid, circles)         c_m1_anchornorm  b=0:21.4 b=1:13.8 b=2:8.5 b=4:4.4 b=8:0.6 b=16:open b=32:open b=64:open
+    whole-instance energy (dotted, triangles)  a_shipped        b=0:17.2 b=1:17.2 b=2:21.4 b=4:21.4 b=8:21.4 b=16:22.1 b=32:23.9 b=64:22.1
+    whole-instance energy (dotted, triangles)  b_m1             b=0:17.2 b=1:17.2 b=2:21.4 b=4:21.4 b=8:21.4 b=16:23.9 b=32:23.9 b=64:23.9
+    whole-instance energy (dotted, triangles)  c_m1_anchornorm  b=0:17.2 b=1:17.2 b=2:21.4 b=4:21.4 b=8:21.4 b=16:23.9 b=32:23.9 b=64:23.9
+
+Markers that move, b_m1 against a_shipped:
+  panel 7b, latency (dashed, squares), b=64: 16.45 -> 20.41
+  panel 7b, whole-instance energy (dotted, triangles), b=2: 16.45 -> 20.29
+  panel 7b, whole-instance energy (dotted, triangles), b=16: 20.29 -> 20.41
+  panel 7b, whole-instance energy (dotted, triangles), b=64: 16.45 -> 20.41
+  panel 1p5b, latency (dashed, squares), b=64: 22.09 -> 23.88
+  panel 1p5b, whole-instance energy (dotted, triangles), b=16: 22.09 -> 23.88
+  panel 1p5b, whole-instance energy (dotted, triangles), b=64: 22.09 -> 23.88
+Markers that move, c_m1_anchornorm against a_shipped:
+  panel 7b, latency (dashed, squares), b=64: 16.45 -> 20.41
+  panel 7b, whole-instance energy (dotted, triangles), b=2: 16.45 -> 20.29
+  panel 7b, whole-instance energy (dotted, triangles), b=16: 20.29 -> 20.41
+  panel 7b, whole-instance energy (dotted, triangles), b=64: 16.45 -> 20.41
+  panel 1p5b, latency (dashed, squares), b=64: 22.09 -> 23.88
+  panel 1p5b, whole-instance energy (dotted, triangles), b=16: 22.09 -> 23.88
+  panel 1p5b, whole-instance energy (dotted, triangles), b=64: 22.09 -> 23.88
+
+b_m1 against c_m1_anchornorm, plotted points: identical

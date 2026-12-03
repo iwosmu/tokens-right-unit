@@ -1,0 +1,1 @@
+DONE calib_tail_mixed rc=0 role=cal7 round=1 position=2 job=6481203 node=r14-6 2026-12-01T17:17:46+0100

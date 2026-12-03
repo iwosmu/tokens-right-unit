@@ -1,0 +1,5 @@
+reproduction OK: 24 canonical b=0 pairs matched (pair identity and delta to 5e-4)
+M3 split-half [joules]: full-sample max delta +21.4; held-out estimate +21.2 (p5 +18.8, p95 +23.1) over 200 splits -> shrinkage 0.15 pts
+M3 split-half [seconds]: full-sample max delta +23.9; held-out estimate +23.3 (p5 +20.2, p95 +25.9) over 200 splits -> shrinkage 0.58 pts
+M4 jitter [joules]: baseline k/n = 11/11; over 100 calibration resamples: 11/11x48, 12/12x27, 11/12x14, 12/13x11
+M4 jitter [seconds]: baseline k/n = 12/13; over 100 calibration resamples: 12/13x100

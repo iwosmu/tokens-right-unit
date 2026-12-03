@@ -1,0 +1,7 @@
+# max_total_num_tokens (KV budget) per (device, model), from the calibration server logs:
+calib_h100_7b/server.5477686.log: max_total_num_tokens=1201907
+calib_h100_1p5b/server.5478950.log: max_total_num_tokens=2809830
+calib_4090d/server.deepseek_r1_distill_qwen_1_5b_.log: max_total_num_tokens=602054
+calib_4090d/server.deepseek_r1_distill_qwen_7b_.log: max_total_num_tokens=98019
+calib_a100_40g/server.deepseek_r1_distill_qwen_1_5b_.log: max_total_num_tokens=1109157
+calib_a100_40g/server.deepseek_r1_distill_qwen_7b_.log: max_total_num_tokens=351570

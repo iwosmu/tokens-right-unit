@@ -1,0 +1,35 @@
+== 7b  job 6481197
+   shard r0 (job 6481197) gpu GPU-2fb5fced-7127-34c3-4143-bac6da359cc7 model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B kv_budget 1201907 idle 119.8 W complete=True
+   B  ctx role     n | engine batch max old/replay (holds) | tok/s: shipped  in-situ  R_eng  R_old [min,max] (per GPU)  R_dec | R_eng/insitu  R_old/shipped | W: shipped  in-situ  P_old  P_dec [min,max] (s/rep)  P_dec-insitu  P_replay(first def.) | cache | T2
+   16   512 anchor    5 |   16/  16 (yes) |    1771    1842    1874    1881 [1870,1895] (1881)    1837 |  1.017  1.062 |  447.9  405.3  424.9  390.5 [388,394] (3.7)  -14.8  390.3 | 0.998 | pass
+   64   512 anchor    5 |   64/  64 (yes) |    6032    6433    6385    6291 [6176,6316] (6291)    5690 |  0.993  1.043 |  579.3  497.9  567.3  481.1 [479,482] (4.3)  -16.8  477.0 | 0.998 | pass
+  128   512 tail      5 |  128/ 128 (yes) |    5830    9749   10384   10574 [9736,10638] (10574)    7610 |  1.065  1.814 |  545.4  589.0  619.6  562.7 [551,563] (5.5)  -26.3  517.6 | 0.998 | FAIL
+  256   512 tail      5 |  256/ 256 (yes) |    7062   15513   15549   14866 [14813,14966] (14866)   11115 |  1.002  2.105 |  557.5  689.4  660.3  681.5 [673,685] (7.7)   -7.9  606.9 | 0.998 | pass
+  512   512 tail      5 |  512/ 512 (yes) |    6481   22024   19864   18730 [18405,19744] (18730)   14167 |  0.902  2.890 |  528.9  689.4  659.4  680.0 [669,691] (11.8)   -9.4  602.0 | 0.998 | FAIL
+   16  2048 anchor    5 |   16/  16 (yes) |    1618    1701    1710    1699 [1692,1710] (1699)    1654 |  1.005  1.050 |  531.3  426.9  525.4  398.6 [398,403] (3.9)  -28.2  396.8 | 1.000 | FAIL
+   64  2048 anchor    5 |   64/  64 (yes) |    4728    4986    4952    4907 [4862,4925] (4907)    4419 |  0.993  1.038 |  621.4  539.7  619.6  523.7 [519,524] (5.8)  -16.1  512.7 | 1.000 | pass
+  128  2048 tail      5 |  128/ 128 (yes) |    4525    6771    7086    7020 [6952,7060] (7020)    5596 |  1.046  1.551 |  609.1  619.7  655.7  605.4 [600,609] (8.2)  -14.3  568.7 | 1.000 | pass
+  256  2048 tail      5 |  256/ 256 (yes) |    5230    9127    9182    9145 [9139,9175] (9145)    7155 |  1.006  1.749 |  621.1  689.4  685.8  685.4 [683,690] (13.0)   -3.9  628.0 | 1.000 | pass
+  416  2048 feasible  5 |  416/ 416 (yes) |       -   10537   10040   10050 [9957,10091] (10050)    7881 |  0.953      - |      -  689.4  686.0  691.0 [677,691] (19.1)    1.6  626.4 | 1.000 | pass
+  512  2048 tail      5 |  465/ 467 (NO) |    4930   11049       -    8542 [8457,8722] (8542)       - |      -  1.733 |  613.0  689.4  674.4      - [-,-] (0.0)      -      - | 0.642 | -
+   16  8192 anchor    5 |   16/  16 (yes) |    1250    1301    1306    1306 [1298,1311] (1306)    1223 |  1.004  1.045 |  607.1  487.7  610.5  474.8 [462,482] (5.2)  -12.9  467.0 | 1.000 | pass
+   64  8192 anchor    5 |   64/  64 (yes) |    2550    2624    2621    2596 [2586,2616] (2596)    2328 |  0.999  1.018 |  672.5  608.5  665.2  609.2 [604,616] (11.1)    0.7  596.1 | 1.000 | pass
+  112  8192 feasible  5 |  112/ 112 (yes) |       -    2949    2972    2956 [2937,2962] (2956)    2605 |  1.008      - |      -  648.5  673.8  637.7 [634,639] (15.7)  -10.8  613.4 | 1.000 | pass
+  128  8192 tail      5 |  123/ 123 (NO) |    2409    3046       -    2530 [2511,2563] (2530)       - |      -  1.050 |  663.0  656.6  666.6      - [-,-] (0.0)      -      - | 0.782 | -
+  T1 (wave defect): tail cells that hold their batch, R_old measured/shipped (confirmed if min over reps > shipped median)
+    (128, 512): 1.81  confirmed
+    (256, 512): 2.10  confirmed
+    (512, 512): 2.89  confirmed
+    (128, 2048): 1.55  confirmed
+    (256, 2048): 1.75  confirmed
+    (512, 2048): does not hold nominal batch (engine max 467)
+    (128, 8192): does not hold nominal batch (engine max 123)
+  T2 (in-situ tail, rate within 5% and decode power within 20 W): 5/7 pass; fail [(128, 512), (512, 512)]; not judged [] -> outcome B
+  anchors: R_old measured/shipped median 1.044 (range 1.018-1.062) -> within 5%
+  tail ratios divided by the anchor ratio of the same ctx: (128, 512): 1.72, (256, 512): 2.00, (512, 512): 2.75, (128, 2048): 1.49, (256, 2048): 1.67
+  anchors, decode-only minus old-window power (W): (16, 512): -34, (16, 2048): -127, (16, 8192): -136, (64, 512): -86, (64, 2048): -96, (64, 8192): -56
+
+  grid tailmeasured: runs/calib_tail/calib_h100_7b.tailmeasured.jsonl  measured cells [(128, 512), (128, 2048), (256, 512), (256, 2048), (512, 512)]; in-situ model rows (batch not held) [(128, 8192), (512, 2048)]; shipped rows kept (KV-filtered anyway) [(128, 32768), (256, 8192), (256, 32768), (512, 8192), (512, 32768)]
+  grid tailmeasured_decode: base /home/iwosmu/aaai27/repo/../next/runs/insitu/calib_h100_7b_tailpatched_power.jsonl missing, skipped
+
+== 1p5b: no result files

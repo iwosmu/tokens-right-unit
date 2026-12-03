@@ -1,0 +1,10 @@
+# Serving / generation environment (cluster): installed by slurm/setup_env.sh
+# The load-bearing pin is SGLang; the rest resolve via sglang[all].
+sglang[all]==0.5.9
+pynvml
+datasets
+httpx
+orjson
+transformers
+math-verify
+# Analysis environment (laptop): exact freeze in requirements-analysis.txt

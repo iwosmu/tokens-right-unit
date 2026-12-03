@@ -1,0 +1,5 @@
+samples=31770
+gpu0: plim_w=[700.0] throttle_hist={0: 24868, 4: 6902} nonbenign={4: 6902}
+gpu1: plim_w=[700.0] throttle_hist={0: 25118, 4: 6652} nonbenign={4: 6652}
+gpu2: plim_w=[700.0] throttle_hist={0: 26365, 4: 5405} nonbenign={4: 5405}
+gpu3: plim_w=[700.0] throttle_hist={0: 25596, 4: 6174} nonbenign={4: 6174}

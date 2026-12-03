@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+L=8192: mean PRM conversation tokens 866 (n=2000)
+L=16384: mean PRM conversation tokens 692 (n=2000)
+conservative batch-1 prefill rate 15950 tok/s (slowest warm row), power ceiling 686 W
+  (1,8192): PRM 0.05s 37J -> 0.21% s, 0.39% slot-J, 0.39% total-J
+  (2,8192): PRM 0.11s 75J -> 0.34% s, 0.73% slot-J, 0.60% total-J
+  (4,8192): PRM 0.22s 149J -> 0.57% s, 1.35% slot-J, 0.97% total-J
+  (8,8192): PRM 0.43s 298J -> 0.96% s, 2.37% slot-J, 1.55% total-J
+  (16,8192): PRM 0.87s 596J -> 1.66% s, 4.14% slot-J, 2.48% total-J
+  (32,8192): PRM 1.74s 1192J -> 2.84% s, 6.87% slot-J, 3.93% total-J
+  (64,8192): PRM 3.48s 2385J -> 4.82% s, 10.58% slot-J, 6.15% total-J
+WORST CASE: 4.82% seconds, 10.58% slot-share J, 6.15% dedicated-total J

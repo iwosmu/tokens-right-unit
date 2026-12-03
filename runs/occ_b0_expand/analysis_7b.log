@@ -1,0 +1,73 @@
+# occ-b0 7B expansion (job 5563637, COMPLETED 05:04:16, rc=0) — analyzed 2026-07-27
+# Estimators: med = paired-by-problem median ratio (paper style); mean = per-problem means, ratio of sums, cluster bootstrap (model-commensurate).
+energy series: 4 GPUs, 725300 samples
+
+      config    n    wall_s  E_win_kJ  E_marg_kJ
+    (1,1024)  100      8.28     2.892      1.838
+    (1,2048)  100     12.95     4.715      3.004
+    (1,4096)  100     15.28     5.575      3.592
+    (1,8192)  100     15.32     5.643      3.608
+   (1,16384)  100     14.58     5.374      3.420
+   (2,16384)  100     20.93     7.789      4.987
+    (4,8192)  100     30.99    11.687      7.526
+   (4,16384)  100     29.84    11.225      7.259
+    (8,4096)  100     33.24    12.332      8.047
+    (8,8192)  100     35.30    13.279      8.757
+   (16,2048)  100     17.53     6.929      4.621
+    (32,512)  100      4.50     1.748      1.159
+   (32,1024)  100      9.13     3.793      2.612
+   (32,4096)  100     35.80    14.513      9.752
+   (64,1024)  100      9.89     4.689      3.410
+   (64,2048)  100     20.35     9.504      6.890
+
+=== pairs: challenger / frontier-row, b=0 ===
+    median = paired-by-problem median ratio (paper estimator);
+    means  = ratio of per-problem means (the estimator the shell
+    prediction is commensurate with). Both rounds pooled, then
+    each round alone. E is the measured window (dedicated) total.
+
+  (1, 2048) -> (32, 1024)   predicted T 0.714 / E 0.984
+      pooled  wall: med 0.573 [0.555,0.744] mean 0.773 [0.705,0.857] n=50  E_window: med 0.669 [0.641,0.852] mean 0.890 [0.811,0.987] n=50
+     round 0  wall: med 0.605 [0.557,1.030] mean 0.755 [0.681,0.852] n=50  E_window: med 0.701 [0.643,1.192] mean 0.869 [0.782,0.984] n=50
+     round 1  wall: med 0.760 [0.555,1.074] mean 0.792 [0.712,0.894] n=50  E_window: med 0.881 [0.642,1.232] mean 0.911 [0.817,1.031] n=50
+
+  (1, 1024) -> (32, 512)   predicted T 0.603 / E 0.841
+      pooled  wall: med 0.544 [0.543,0.544] mean 0.587 [0.566,0.614] n=50  E_window: med 0.598 [0.596,0.601] mean 0.646 [0.621,0.677] n=50
+     round 0  wall: med 0.544 [0.543,0.546] mean 0.601 [0.571,0.642] n=50  E_window: med 0.598 [0.596,0.601] mean 0.661 [0.627,0.709] n=50
+     round 1  wall: med 0.543 [0.543,0.544] mean 0.574 [0.553,0.600] n=50  E_window: med 0.597 [0.595,0.600] mean 0.631 [0.607,0.661] n=50
+
+  (1, 4096) -> (16, 2048)   predicted T 0.927 / E 1.140
+      pooled  wall: med 0.695 [0.574,1.146] mean 0.906 [0.807,1.026] n=50  E_window: med 0.763 [0.604,1.262] mean 0.972 [0.868,1.100] n=50
+     round 0  wall: med 0.836 [0.634,1.231] mean 0.844 [0.744,0.981] n=50  E_window: med 0.916 [0.690,1.344] mean 0.907 [0.800,1.052] n=50
+     round 1  wall: med 1.186 [0.928,1.459] mean 0.978 [0.843,1.157] n=50  E_window: med 1.280 [1.002,1.555] mean 1.052 [0.906,1.249] n=50
+
+  (1, 4096) -> (64, 1024)   predicted T 0.548 / E 0.848
+      pooled  wall: med 0.391 [0.322,0.647] mean 0.532 [0.468,0.612] n=50  E_window: med 0.504 [0.411,0.839] mean 0.683 [0.601,0.786] n=50
+     round 0  wall: med 0.470 [0.354,0.695] mean 0.491 [0.429,0.578] n=50  E_window: med 0.607 [0.456,0.914] mean 0.630 [0.549,0.742] n=50
+     round 1  wall: med 0.695 [0.609,0.849] mean 0.580 [0.496,0.691] n=50  E_window: med 0.895 [0.793,1.125] mean 0.748 [0.638,0.894] n=50
+
+  (1, 8192) -> (64, 2048)   predicted T 0.862 / E 1.305
+      pooled  wall: med 1.088 [0.666,1.458] mean 0.829 [0.682,1.035] n=50  E_window: med 1.417 [0.908,1.785] mean 1.051 [0.868,1.310] n=50
+     round 0  wall: med 1.270 [1.034,1.616] mean 0.858 [0.689,1.100] n=50  E_window: med 1.731 [1.263,2.028] mean 1.089 [0.881,1.390] n=50
+     round 1  wall: med 1.387 [1.057,1.649] mean 0.802 [0.642,1.023] n=50  E_window: med 1.751 [1.291,2.132] mean 1.016 [0.816,1.293] n=50
+
+  (1, 16384) -> (8, 4096)   predicted T 0.996 / E 1.107
+      pooled  wall: med 1.267 [1.000,1.562] mean 1.042 [0.831,1.336] n=50  E_window: med 1.298 [1.031,1.618] mean 1.066 [0.847,1.376] n=50
+     round 0  wall: med 1.738 [1.378,2.043] mean 1.169 [0.883,1.561] n=50  E_window: med 1.816 [1.447,2.168] mean 1.198 [0.901,1.613] n=50
+     round 1  wall: med 1.362 [1.157,2.132] mean 0.943 [0.712,1.296] n=50  E_window: med 1.401 [1.183,2.213] mean 0.961 [0.723,1.330] n=50
+
+  (2, 16384) -> (4, 8192)   predicted T 0.964 / E 0.996
+      pooled  wall: med 1.071 [0.946,1.237] mean 0.906 [0.751,1.127] n=50  E_window: med 1.100 [0.952,1.285] mean 0.906 [0.748,1.133] n=50
+     round 0  wall: med 1.123 [0.970,1.375] mean 0.892 [0.738,1.129] n=50  E_window: med 1.135 [0.972,1.392] mean 0.891 [0.735,1.131] n=50
+     round 1  wall: med 1.059 [0.956,1.265] mean 0.921 [0.718,1.216] n=50  E_window: med 1.100 [0.955,1.277] mean 0.922 [0.715,1.226] n=50
+
+  (2, 16384) -> (32, 4096)   predicted T 0.927 / E 1.193
+      pooled  wall: med 1.324 [1.122,1.579] mean 0.862 [0.679,1.126] n=50  E_window: med 1.470 [1.249,1.732] mean 0.955 [0.754,1.247] n=50
+     round 0  wall: med 1.667 [1.198,1.898] mean 0.848 [0.657,1.142] n=50  E_window: med 1.899 [1.293,2.156] mean 0.938 [0.732,1.264] n=50
+     round 1  wall: med 1.367 [1.250,1.827] mean 0.878 [0.679,1.178] n=50  E_window: med 1.566 [1.382,2.121] mean 0.973 [0.753,1.310] n=50
+
+  (4, 16384) -> (8, 8192)   predicted T 0.900 / E 0.943
+      pooled  wall: med 1.098 [0.880,1.296] mean 0.952 [0.819,1.117] n=50  E_window: med 1.143 [0.873,1.315] mean 0.966 [0.828,1.135] n=50
+     round 0  wall: med 1.298 [1.020,1.434] mean 0.992 [0.828,1.206] n=50  E_window: med 1.315 [1.033,1.481] mean 1.005 [0.836,1.227] n=50
+     round 1  wall: med 1.055 [0.968,1.234] mean 0.915 [0.758,1.118] n=50  E_window: med 1.087 [0.967,1.259] mean 0.928 [0.765,1.136] n=50
+

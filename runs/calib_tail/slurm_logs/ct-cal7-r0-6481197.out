@@ -1,0 +1,16 @@
+CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0 node=r14-9
+Cuda compilation tools, release 12.8, V12.8.61
+Build cuda_12.8.r12.8/compiler.35404655_0
+sglang 0.5.9 httpx 0.28.1
+preflight ok: CUDA_HOME=/usr/local/easybuild/software/CUDA/12.8.0
+split layout: role cal7 round 0 position 0
+WARN: cannot lock clocks (no root) — recording actual clocks instead; report in paper
+pre-analysis sha256 verified: runs/calib_tail/PREANALYSIS.md 13b34ca04eece018761dac3ad2f632398187a62d1b4ea5273dff84397c1fd611
+pre-analysis sha256 verified: runs/mixed_context/PREANALYSIS.md daa7a7a7a15e81489bb4ff8b5a5f1a1236782aa60605df220ae3fdc9b9a6c7be
+round 0: launched cal7 server gpu=0 uuid=GPU-2fb5fced-7127-34c3-4143-bac6da359cc7 port=23197 model=deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+round 0: server gpu=0 healthy on :23197
+round 0: shard cal7 on gpu=0 port=23197
+round 0 done rc=0
+== 7b: no result files
+== 1p5b: no result files
+DONE calib_tail_mixed rc=0

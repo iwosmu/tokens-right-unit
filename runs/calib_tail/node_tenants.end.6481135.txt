@@ -1,0 +1,1 @@
+      4 RUNNING gres/gpu:hopper:1,gres/storage:local:40G,gres/storage:lustre:1

@@ -1,0 +1,58 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+acc matrix cached to runs/insitu_audit/h100_14b.math500.accmatrix_16k.json
+acc matrix: 42 configs x 500 problems (200 draws each)
+b=0 [J] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=0 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.286  95% CI [+0.252, +0.321]  SIG
+b=0 [J] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=0 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.149  95% CI [+0.124, +0.175]  SIG
+b=0 [J] (w=1,L=4096) -> (w=8,L=2048)  d=+0.009  95% CI [-0.004, +0.022]  ns
+b=0 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=0 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=0 [J] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=0 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=0, attribution=marginal: J-reversals 2/4 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=1 [S] (w=1,L=1024) -> (w=64,L=512)  d=+0.286  95% CI [+0.252, +0.321]  SIG
+b=1 [S] (w=1,L=2048) -> (w=64,L=1024)  d=+0.149  95% CI [+0.124, +0.175]  SIG
+b=1 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=1 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=1 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=1, attribution=marginal: J-reversals 0/0 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=2 [S] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=2 [S] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=2 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=2 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=2 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=2, attribution=marginal: J-reversals 0/0 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=4 [S] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=4 [S] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=4 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=4 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=4 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=4, attribution=marginal: J-reversals 0/0 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=8 [S] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=8 [S] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=8 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=8 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=8 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=8, attribution=marginal: J-reversals 0/0 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=16 [S] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=16 [S] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=16 [S] (w=1,L=4096) -> (w=16,L=2048)  d=+0.044  95% CI [+0.031, +0.058]  SIG
+b=16 [S] (w=2,L=16384) -> (w=4,L=8192)  d=+0.023  95% CI [+0.016, +0.029]  SIG
+b=16 [S] (w=4,L=16384) -> (w=8,L=8192)  d=+0.001  95% CI [-0.006, +0.006]  ns
+b=16, attribution=marginal: J-reversals 0/0 significant; s-reversals 4/5 significant (paired bootstrap over 500 problems, B=2000)
+
+b=32 [S] (w=1,L=1024) -> (w=32,L=512)  d=+0.197  95% CI [+0.169, +0.225]  SIG
+b=32 [S] (w=1,L=2048) -> (w=32,L=1024)  d=+0.108  95% CI [+0.087, +0.128]  SIG
+b=32 [S] (w=1,L=4096) -> (w=8,L=2048)  d=+0.009  95% CI [-0.004, +0.022]  ns
+b=32, attribution=marginal: J-reversals 0/0 significant; s-reversals 2/3 significant (paired bootstrap over 500 problems, B=2000)
+
+b=64, attribution=marginal: J-reversals 0/0 significant; s-reversals 0/0 significant (paired bootstrap over 500 problems, B=2000)
+
+wrote runs/insitu_audit/h100_14b.math500.byload_16k.insitu.csv

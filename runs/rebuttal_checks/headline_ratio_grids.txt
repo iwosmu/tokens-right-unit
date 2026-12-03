@@ -1,0 +1,9 @@
+calib.jsonl (64, 1024) (1, 2048) T 0.789 J 1.239
+calib.jsonl (32, 1024) (1, 2048) T 0.714 J 0.984
+calib.jsonl (64, 1024) (32, 1024) T 1.105 J 1.259
+calib_h100_7b_tailpatched.jsonl (64, 1024) (1, 2048) T 0.789 J 1.239
+calib_h100_7b_tailpatched.jsonl (32, 1024) (1, 2048) T 0.714 J 0.984
+calib_h100_7b_tailpatched.jsonl (64, 1024) (32, 1024) T 1.105 J 1.259
+calib_h100_7b_tailpatched_power.jsonl (64, 1024) (1, 2048) T 0.789 J 1.052
+calib_h100_7b_tailpatched_power.jsonl (32, 1024) (1, 2048) T 0.714 J 0.843
+calib_h100_7b_tailpatched_power.jsonl (64, 1024) (32, 1024) T 1.105 J 1.248

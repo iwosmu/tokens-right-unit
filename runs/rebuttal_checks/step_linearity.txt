@@ -1,0 +1,7 @@
+B=  1 ctx 512-32768 step 8.6-9.7 ms  linear fit max rel err 0.003
+B=  2 ctx 512-32768 step 8.8-10.8 ms  linear fit max rel err 0.002
+B=  4 ctx 512-32768 step 8.9-12.9 ms  linear fit max rel err 0.005
+B=  8 ctx 512-32768 step 9.1-16.7 ms  linear fit max rel err 0.008
+B= 16 ctx 512-32768 step 9.0-24.4 ms  linear fit max rel err 0.008
+B= 32 ctx 512-32768 step 9.6-48.8 ms  linear fit max rel err 0.084
+B= 64 ctx 512-8192 step 10.6-25.1 ms  linear fit max rel err 0.001

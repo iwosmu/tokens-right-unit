@@ -1,0 +1,2 @@
+b8302b8f70d911a7b548bf14ff1ccad4d3f7d3923b8fb540b14a3e3002ba81ce  harness/cost_validate.py
+4581e298d6182c4124d6358a07de0fbbaaf1444361674934a497296fdbbfa3fb  slurm/costval_16k.slurm

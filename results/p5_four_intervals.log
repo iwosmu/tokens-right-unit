@@ -1,0 +1,43 @@
+P5 four-arm serving paired intervals
+command: .venv/bin/python runs/p5_four_intervals.py --input runs/p5_four/serve.5562531.jsonl --resamples 100000 --seed 20260727
+seed: 20260727   resamples: 100000
+bootstrap: paired percentile over common query indices; NumPy PCG64
+confidence: 95.0%   quantiles: numpy.quantile(method="linear")
+python: 3.14.6   numpy: 2.5.1
+input: runs/p5_four/serve.5562531.jsonl
+arm order as run: static,static8,static32,controller
+policy table: {'0': [8, 8192], '1': [8, 8192], '2': [8, 8192], '4': [8, 8192], '8': [8, 8192], '16': [8, 8192], '32': [64, 4096], '64': [8, 8192]}
+common queries across static, static8, static32, controller: 120
+SLO threshold: 90.0 s   accuracy target: 92.0%
+
+Observed arms
+  static      accuracy 117/120 (97.500%), Wilson [92.9,99.1] (above target), SLO 64/120 (53.333%), median latency 83.586 s
+  static8     accuracy 112/120 (93.333%), Wilson [87.4,96.6] (below target), SLO 96/120 (80.000%), median latency 48.252 s
+  static32    accuracy 115/120 (95.833%), Wilson [90.6,98.2] (below target), SLO 67/120 (55.833%), median latency 83.766 s
+  controller  accuracy 116/120 (96.667%), Wilson [91.7,98.7] (below target), SLO 90/120 (75.000%), median latency 60.209 s
+
+Paired contrasts (left minus right)
+  static8 - static:
+      SLO (pp)            +26.7 [+19.2, +35.0]
+      median latency (s)  -35.3 [-48.6, -22.8]
+      accuracy (pp)       -4.2 [-8.3, -0.8]
+  static32 - static:
+      SLO (pp)            +2.5 [-7.5, +12.5]
+      median latency (s)  +0.2 [-17.2, +13.1]
+      accuracy (pp)       -1.7 [-4.2, +0.0]
+  controller - static:
+      SLO (pp)            +21.7 [+12.5, +31.7]
+      median latency (s)  -23.4 [-40.4, -11.7]
+      accuracy (pp)       -0.8 [-2.5, +0.0]
+  static32 - static8:
+      SLO (pp)            -24.2 [-34.2, -14.2]
+      median latency (s)  +35.5 [+20.7, +44.7]
+      accuracy (pp)       +2.5 [-0.8, +6.7]
+  controller - static32:
+      SLO (pp)            +19.2 [+10.0, +29.2]
+      median latency (s)  -23.6 [-31.5, -15.2]
+      accuracy (pp)       +0.8 [+0.0, +2.5]
+  controller - static8:
+      SLO (pp)            -5.0 [-13.3, +2.5]
+      median latency (s)  +12.0 [-0.0, +19.2]
+      accuracy (pp)       +3.3 [+0.0, +7.5]
