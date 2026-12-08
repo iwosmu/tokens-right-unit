@@ -38,6 +38,12 @@ needed only to rebuild the accuracy matrices, to re-run the validity gates
 (`harness/rm_score.py`, `scripts/prm_cost_check.py`). Unpack them into
 the same paths under `runs/` (`zstd -d`).
 
+The traces also cover four models the paper does not analyse:
+R1-Distill-Qwen-14B and 32B, R1-Distill-Llama-8B and Qwen3-8B. They were
+used only for the validity gates, which compare each model's majority-vote
+accuracy with published results. The cost model and every result in the
+paper use R1-Distill-Qwen-1.5B and 7B.
+
 ## Setup
 
 ```sh

@@ -6,9 +6,9 @@ after that, what each one affects, and how it was measured. Section numbers
 in this file refer to the submitted version of the paper (see the mapping
 in `README.md`).
 
-The paper's Setup section credits the per-model external-validity gates with
-"catching two real pipeline bugs (reproducibility appendix)".
-This file is that report. Both bugs were found and fixed on 2026-07-12,
+The submitted paper's Setup section credits the per-model external-validity
+gates with "catching two real pipeline bugs (reproducibility appendix)".
+The camera-ready cut that sentence for space. This file is that report. Both bugs were found and fixed on 2026-07-12,
 before any affected number entered the paper; every published number
 descends from post-fix artifacts.
 
