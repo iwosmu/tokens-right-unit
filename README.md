@@ -3,7 +3,7 @@
 Code and measurements for
 
 > Iwo Smura and Tomasz Jan Kajdanowicz. **Compute-Optimal Test-Time Scaling:
-> When Are Tokens the Right Unit?** AAAI 2027. arXiv: ARXIV_ID.
+> When Are Tokens the Right Unit?** AAAI 2027. arXiv link to follow.
 
 The paper prices test-time-scaling allocations (width `w` samples, length
 cap `L` tokens, majority vote) in wall-clock seconds and GPU-board energy
@@ -29,7 +29,7 @@ ENVIRONMENT.md  hardware and software inventory
 ```
 
 The raw generation traces for MATH-500 and AIME (`*.samples.jsonl`) are on
-Zenodo: **DOI: ZENODO_DOI**. The GPQA-diamond traces are available on
+Zenodo (DOI to follow; until then, on request). The GPQA-diamond traces are available on
 request: the completions restate the questions, and the GPQA authors ask
 that examples not be posted in plain text. No analysis below needs the
 traces. They are
